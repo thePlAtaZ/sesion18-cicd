@@ -55,7 +55,7 @@ class ProveedorDemo:
         return {
             "categoria": categoria,
             "prioridad": prioridad,
-            "respuesta": "Demo local: revisa la incidencia con el equipo de soporte.",
+            "respuesta": "Demo local: contacta con soporte e indica el problema de acceso.",
         }
 
 
