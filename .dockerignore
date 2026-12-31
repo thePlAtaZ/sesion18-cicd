@@ -1,0 +1,8 @@
+# Solo se envían al constructor los archivos necesarios para ejecutar la API.
+**
+!Dockerfile
+!requirements.txt
+!app.py
+!config.py
+!modelos.py
+!proveedor.py

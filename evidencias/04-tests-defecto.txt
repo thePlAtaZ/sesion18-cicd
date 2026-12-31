@@ -1,0 +1,39 @@
+...............F.........F............F..                                [100%]
+================================== FAILURES ===================================
+____ test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo] ____
+tests\test_api.py:119: in test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado
+    assert respuesta.status_code == estado
+E   assert 200 == 502
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+{"fecha": "2026-12-31T09:03:49.140965+00:00", "evento": "peticion", "request_id": "95a43a62-bd11-4f0b-a320-e1e91f2b0255", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.775, "codigo_error": null, "error_tipo": null}
+HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+------------------------------ Captured log call ------------------------------
+INFO     sesion18.api:app.py:72 {"fecha": "2026-12-31T09:03:49.140965+00:00", "evento": "peticion", "request_id": "95a43a62-bd11-4f0b-a320-e1e91f2b0255", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.775, "codigo_error": null, "error_tipo": null}
+INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+_____ test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo] _____
+tests\test_api.py:188: in test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos
+    assert evento["estado"] == estado
+E   assert 200 == 502
+---------------------------- Captured stderr call -----------------------------
+{"fecha": "2026-12-31T09:03:49.501943+00:00", "evento": "peticion", "request_id": "044655cd-a165-4c8a-aac2-5cb7f66661a5", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.403, "codigo_error": null, "error_tipo": null}
+HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+------------------------------ Captured log call ------------------------------
+INFO     sesion18.api:app.py:72 {"fecha": "2026-12-31T09:03:49.501943+00:00", "evento": "peticion", "request_id": "044655cd-a165-4c8a-aac2-5cb7f66661a5", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.403, "codigo_error": null, "error_tipo": null}
+INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+_________ test_fallo_controlado_en_staging_devuelve_502_sin_resultado _________
+tests\test_config_y_demo.py:73: in test_fallo_controlado_en_staging_devuelve_502_sin_resultado
+    assert respuesta.status_code == 502
+E   assert 200 == 502
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+{"fecha": "2026-12-31T09:03:49.709515+00:00", "evento": "peticion", "request_id": "bdd76819-2a4b-4bf7-ac54-2e144e1196c4", "version": "desarrollo-local", "entorno": "staging", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.009, "codigo_error": null, "error_tipo": null}
+HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+------------------------------ Captured log call ------------------------------
+INFO     sesion18.api:app.py:72 {"fecha": "2026-12-31T09:03:49.709515+00:00", "evento": "peticion", "request_id": "bdd76819-2a4b-4bf7-ac54-2e144e1196c4", "version": "desarrollo-local", "entorno": "staging", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.009, "codigo_error": null, "error_tipo": null}
+INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+=========================== short test summary info ===========================
+FAILED tests/test_api.py::test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo]
+FAILED tests/test_api.py::test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo]
+FAILED tests/test_config_y_demo.py::test_fallo_controlado_en_staging_devuelve_502_sin_resultado
+3 failed, 38 passed in 1.32s

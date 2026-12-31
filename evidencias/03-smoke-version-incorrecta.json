@@ -1,0 +1,7 @@
+{
+  "fecha_utc": "2026-12-31T09:03:45.377011+00:00",
+  "version_esperada": "otra-version",
+  "resultado": "fallido",
+  "error_tipo": "ErrorSmoke",
+  "error": "Responde una versión inesperada."
+}

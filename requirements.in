@@ -1,0 +1,4 @@
+# Dependencias directas de la API. Las versiones resueltas están en requirements.txt.
+fastapi>=0.115,<1
+pydantic>=2.10,<3
+uvicorn>=0.34,<1

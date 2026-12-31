@@ -1,0 +1,49 @@
+{
+  "fecha_utc": "2026-12-31T09:03:41.645915+00:00",
+  "version_esperada": "validacion-final",
+  "peticiones": [
+    {
+      "metodo": "GET",
+      "estado": 200,
+      "duracion_cliente_ms": 66.588,
+      "request_id": "d6e5024f-1fe0-4010-a7d1-553dadb9f69d",
+      "respuesta": {
+        "estado": "ok",
+        "version": "validacion-final",
+        "entorno": "staging",
+        "modo": "demo"
+      }
+    },
+    {
+      "metodo": "POST",
+      "estado": 200,
+      "duracion_cliente_ms": 26.001,
+      "request_id": "d9b149c7-8612-425c-92c7-3320ffcbeed3",
+      "respuesta": {
+        "version": "validacion-final",
+        "request_id": "d9b149c7-8612-425c-92c7-3320ffcbeed3",
+        "modo": "demo",
+        "resultado": {
+          "categoria": "acceso",
+          "prioridad": "media",
+          "respuesta": "Demo local: revisa la incidencia con el equipo de soporte."
+        }
+      }
+    },
+    {
+      "metodo": "POST",
+      "estado": 422,
+      "duracion_cliente_ms": 14.437,
+      "request_id": "593c7e4f-3e3b-4efb-8a48-fea9de23b6b9",
+      "respuesta": {
+        "version": "validacion-final",
+        "request_id": "593c7e4f-3e3b-4efb-8a48-fea9de23b6b9",
+        "error": {
+          "codigo": "entrada_invalida",
+          "mensaje": "Envía JSON con un único campo texto de 1 a 1000 caracteres."
+        }
+      }
+    }
+  ],
+  "resultado": "correcto"
+}

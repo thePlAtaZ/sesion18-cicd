@@ -1,0 +1,79 @@
+name: Operar staging
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: Desplegar, volver a una versión anterior o inyectar un fallo del proveedor
+        type: choice
+        options: [desplegar, rollback, fallo]
+        required: true
+      commit:
+        description: SHA completo de una versión publicada y validada
+        type: string
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: staging
+  cancel-in-progress: false
+jobs:
+  staging:
+    if: github.ref == 'refs/heads/main' && vars.LAB_ENABLED == 'true'
+    environment: staging
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      VERSION_COMMIT: ${{ inputs.commit }}
+      ACCION: ${{ inputs.accion }}
+      LAB_CONFIG: ${{ vars.LAB_CONFIG }}
+      EVIDENCE_DIR: evidencias-ci/operacion
+    steps:
+      - name: Obtener el código de main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verificar que la versión tiene una entrega correcta
+        run: |
+          [[ "$VERSION_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+          gh release view "commit-$VERSION_COMMIT" --json tagName > release.json
+          gh release download "commit-$VERSION_COMMIT" --pattern entrega.json --dir version-validada
+          gh run list --workflow publicar.yml --commit "$VERSION_COMMIT" --status success --json databaseId --limit 10 > ejecuciones.json
+          python - <<'PY'
+          import json, os
+          assert json.load(open('ejecuciones.json')), 'No hay una entrega correcta de este commit'
+          entrega = json.load(open('version-validada/entrega.json'))
+          assert entrega['commit'] == os.environ['VERSION_COMMIT']
+          with open(os.environ['GITHUB_ENV'], 'a') as f:
+              f.write('EXPECTED_DIGEST=' + entrega['digest'] + '\n')
+          PY
+      - name: Preparar Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version-file: .python-version
+      - name: Instalar herramientas de operación
+        run: python -m pip install -r requirements-ops.txt
+      - name: Obtener credenciales temporales de AWS
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: eu-north-1
+          allowed-account-ids: "398915901237"
+      - name: Desplegar por digest y comprobar la API
+        run: |
+          if [ "$ACCION" = fallo ]; then
+            python aws/laboratorio.py fallo --commit "$VERSION_COMMIT"
+          else
+            python aws/laboratorio.py desplegar --commit "$VERSION_COMMIT"
+          fi
+      - name: Conservar evidencias del entorno
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: staging-${{ github.run_id }}
+          path: evidencias-ci/operacion/
+          retention-days: 30

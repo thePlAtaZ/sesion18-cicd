@@ -1,0 +1,53 @@
+{
+  "fecha_utc": "2026-12-31T08:14:54.818899+00:00",
+  "alcance": "Servidor Uvicorn real en loopback; proveedor demo sin inferencia real.",
+  "url_temporal": "http://127.0.0.1:53343",
+  "servidor_detenido_al_finalizar": true,
+  "peticiones": [
+    {
+      "ruta": "/health",
+      "metodo": "GET",
+      "estado": 200,
+      "duracion_cliente_ms": 46.54,
+      "request_id": "53f5d1cb-9b1c-4064-832d-9ef94a67049e",
+      "respuesta": {
+        "estado": "ok",
+        "version": "verificacion-local-a",
+        "entorno": "local",
+        "modo": "demo"
+      }
+    },
+    {
+      "ruta": "/clasificar",
+      "metodo": "POST",
+      "estado": 200,
+      "duracion_cliente_ms": 6.98,
+      "request_id": "8068ce35-c1b2-4abb-948d-e144605ad0eb",
+      "respuesta": {
+        "version": "verificacion-local-a",
+        "request_id": "8068ce35-c1b2-4abb-948d-e144605ad0eb",
+        "modo": "demo",
+        "resultado": {
+          "categoria": "acceso",
+          "prioridad": "media",
+          "respuesta": "Demo local: revisa la incidencia con el equipo de soporte."
+        }
+      }
+    },
+    {
+      "ruta": "/clasificar",
+      "metodo": "POST",
+      "estado": 422,
+      "duracion_cliente_ms": 14.056,
+      "request_id": "46edad00-63d5-4a58-8c43-9338e1b302b5",
+      "respuesta": {
+        "version": "verificacion-local-a",
+        "request_id": "46edad00-63d5-4a58-8c43-9338e1b302b5",
+        "error": {
+          "codigo": "entrada_invalida",
+          "mensaje": "Envía JSON con un único campo texto de 1 a 1000 caracteres."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+name: Publicar version validada
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publicar-main
+  cancel-in-progress: false
+jobs:
+  comprobaciones:
+    uses: ./.github/workflows/ci.yml
+  publicar:
+    if: github.ref == 'refs/heads/main' && vars.LAB_ENABLED == 'true'
+    needs: comprobaciones
+    environment: staging
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      id-token: write
+      contents: write
+    env:
+      AWS_REGION: eu-north-1
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      APP_VERSION: ${{ github.sha }}
+      ECR_REPOSITORY: ${{ vars.ECR_REPOSITORY }}
+    steps:
+      - name: Obtener el código
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Recuperar la imagen que pasó las comprobaciones
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: imagen-${{ github.run_id }}
+          path: imagen-validada
+      - name: Credenciales temporales de AWS mediante OIDC
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: eu-north-1
+          allowed-account-ids: "398915901237"
+      - name: Publicar el mismo artefacto en ECR
+        run: |
+          docker load --input imagen-validada/imagen.tar
+          REGISTRO="${ECR_REPOSITORY%%/*}"
+          aws ecr get-login-password --region "$AWS_REGION" | docker login --username AWS --password-stdin "$REGISTRO"
+          docker tag sesion18-api:ci "$ECR_REPOSITORY:sha-$APP_VERSION"
+          docker push "$ECR_REPOSITORY:sha-$APP_VERSION"
+          DIGEST=$(aws ecr describe-images --repository-name s18-api --image-ids "imageTag=sha-$APP_VERSION" --query 'imageDetails[0].imageDigest' --output text)
+          export DIGEST
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          datos = {'commit': os.environ['APP_VERSION'], 'digest': os.environ['DIGEST'], 'imagen': os.environ['ECR_REPOSITORY'] + '@' + os.environ['DIGEST'], 'run_id': os.environ['GITHUB_RUN_ID']}
+          Path('entrega.json').write_text(json.dumps(datos, indent=2) + '\n')
+          PY
+      - name: Conservar el digest en una release
+        run: |
+          gh release create "commit-$APP_VERSION" entrega.json --target "$APP_VERSION" --title "Versión ${APP_VERSION:0:7}" --notes-file entrega.json
+      - name: Guardar el manifiesto de entrega
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: entrega-${{ github.run_id }}
+          path: entrega.json
+          retention-days: 30

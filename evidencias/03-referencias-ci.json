@@ -1,0 +1,44 @@
+{
+  "fecha_utc": "2026-12-31T08:21:57.722561+00:00",
+  "acciones": [
+    {
+      "accion": "actions/checkout",
+      "version": "v7.0.1",
+      "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "referencia_oficial": "https://api.github.com/repos/actions/checkout/git/ref/tags/v7.0.1",
+      "commit_oficial": "https://github.com/actions/checkout/commit/3d3c42e5aac5ba805825da76410c181273ba90b1"
+    },
+    {
+      "accion": "actions/setup-python",
+      "version": "v7.1.0",
+      "sha": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "referencia_oficial": "https://api.github.com/repos/actions/setup-python/git/ref/tags/v7.1.0",
+      "commit_oficial": "https://github.com/actions/setup-python/commit/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+    },
+    {
+      "accion": "actions/upload-artifact",
+      "version": "v7.0.2",
+      "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+      "referencia_oficial": "https://api.github.com/repos/actions/upload-artifact/git/ref/tags/v7.0.2",
+      "commit_oficial": "https://github.com/actions/upload-artifact/commit/cf430e030ddbb5b0abf93d22962f4752f3646cd9"
+    },
+    {
+      "accion": "aws-actions/configure-aws-credentials",
+      "version": "v6.3.3",
+      "sha": "789683517d297d8e6dae7a179e3ab5483a61a739",
+      "commit_oficial": "https://github.com/aws-actions/configure-aws-credentials/commit/789683517d297d8e6dae7a179e3ab5483a61a739"
+    },
+    {
+      "accion": "actions/download-artifact",
+      "version": "v8.0.2",
+      "sha": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
+      "commit_oficial": "https://github.com/actions/download-artifact/commit/9000827ccba6bdab643e8b6fd33ac0654aef8333"
+    }
+  ],
+  "imagen_base": {
+    "tag": "3.12.16-slim-bookworm",
+    "digest": "sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2",
+    "referencia": "python:3.12.16-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2",
+    "registro": "https://registry-1.docker.io/v2/library/python/manifests/3.12.16-slim-bookworm"
+  }
+}

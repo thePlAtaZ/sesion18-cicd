@@ -1,0 +1,29 @@
+{
+  "fecha_utc": "2026-12-31T09:03:50.409129+00:00",
+  "alcance": "Prueba local en copia aislada; no acredita bloqueo en GitHub.",
+  "fallo_introducido": "Inventar una clasificación cuando falla el proveedor.",
+  "tests_ejecutados": 41,
+  "tests_fallidos": 3,
+  "originales_sin_cambios": true,
+  "fallo_detectado_como_se_esperaba": true,
+  "comprobaciones": [
+    {
+      "comprobacion": "analisis",
+      "comando": "python -m ruff check .",
+      "codigo_salida": 0,
+      "salida": "All checks passed!\n"
+    },
+    {
+      "comprobacion": "formato",
+      "comando": "python -m ruff format --check .",
+      "codigo_salida": 0,
+      "salida": "7 files already formatted\n"
+    },
+    {
+      "comprobacion": "tests",
+      "comando": "python -m pytest -q --tb=short --junitxml=tests-defecto.xml",
+      "codigo_salida": 1,
+      "salida": "...............F.........F............F..                                [100%]\n================================== FAILURES ===================================\n____ test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo] ____\ntests\\test_api.py:119: in test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado\n    assert respuesta.status_code == estado\nE   assert 200 == 502\nE    +  where 200 = <Response [200 OK]>.status_code\n---------------------------- Captured stderr call -----------------------------\n{\"fecha\": \"2026-12-31T09:03:49.140965+00:00\", \"evento\": \"peticion\", \"request_id\": \"95a43a62-bd11-4f0b-a320-e1e91f2b0255\", \"version\": \"version-pruebas\", \"entorno\": \"local\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 1.775, \"codigo_error\": null, \"error_tipo\": null}\nHTTP Request: POST http://testserver/clasificar \"HTTP/1.1 200 OK\"\n------------------------------ Captured log call ------------------------------\nINFO     sesion18.api:app.py:72 {\"fecha\": \"2026-12-31T09:03:49.140965+00:00\", \"evento\": \"peticion\", \"request_id\": \"95a43a62-bd11-4f0b-a320-e1e91f2b0255\", \"version\": \"version-pruebas\", \"entorno\": \"local\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 1.775, \"codigo_error\": null, \"error_tipo\": null}\nINFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar \"HTTP/1.1 200 OK\"\n_____ test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo] _____\ntests\\test_api.py:188: in test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos\n    assert evento[\"estado\"] == estado\nE   assert 200 == 502\n---------------------------- Captured stderr call -----------------------------\n{\"fecha\": \"2026-12-31T09:03:49.501943+00:00\", \"evento\": \"peticion\", \"request_id\": \"044655cd-a165-4c8a-aac2-5cb7f66661a5\", \"version\": \"version-pruebas\", \"entorno\": \"local\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 2.403, \"codigo_error\": null, \"error_tipo\": null}\nHTTP Request: POST http://testserver/clasificar \"HTTP/1.1 200 OK\"\n------------------------------ Captured log call ------------------------------\nINFO     sesion18.api:app.py:72 {\"fecha\": \"2026-12-31T09:03:49.501943+00:00\", \"evento\": \"peticion\", \"request_id\": \"044655cd-a165-4c8a-aac2-5cb7f66661a5\", \"version\": \"version-pruebas\", \"entorno\": \"local\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 2.403, \"codigo_error\": null, \"error_tipo\": null}\nINFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar \"HTTP/1.1 200 OK\"\n_________ test_fallo_controlado_en_staging_devuelve_502_sin_resultado _________\ntests\\test_config_y_demo.py:73: in test_fallo_controlado_en_staging_devuelve_502_sin_resultado\n    assert respuesta.status_code == 502\nE   assert 200 == 502\nE    +  where 200 = <Response [200 OK]>.status_code\n---------------------------- Captured stderr call -----------------------------\n{\"fecha\": \"2026-12-31T09:03:49.709515+00:00\", \"evento\": \"peticion\", \"request_id\": \"bdd76819-2a4b-4bf7-ac54-2e144e1196c4\", \"version\": \"desarrollo-local\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 2.009, \"codigo_error\": null, \"error_tipo\": null}\nHTTP Request: POST http://testserver/clasificar \"HTTP/1.1 200 OK\"\n------------------------------ Captured log call ------------------------------\nINFO     sesion18.api:app.py:72 {\"fecha\": \"2026-12-31T09:03:49.709515+00:00\", \"evento\": \"peticion\", \"request_id\": \"bdd76819-2a4b-4bf7-ac54-2e144e1196c4\", \"version\": \"desarrollo-local\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 2.009, \"codigo_error\": null, \"error_tipo\": null}\nINFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar \"HTTP/1.1 200 OK\"\n=========================== short test summary info ===========================\nFAILED tests/test_api.py::test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo]\nFAILED tests/test_api.py::test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo]\nFAILED tests/test_config_y_demo.py::test_fallo_controlado_en_staging_devuelve_502_sin_resultado\n3 failed, 38 passed in 1.32s\n"
+    }
+  ]
+}
