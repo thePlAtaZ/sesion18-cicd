@@ -1,4 +1,4 @@
-...............F.........F............F..                                [100%]
+...............F.........F....FFF.F.........F..                          [100%]
 ================================== FAILURES ===================================
 ____ test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo] ____
 tests\test_api.py:119: in test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado
@@ -6,34 +6,82 @@ tests\test_api.py:119: in test_fallo_del_proveedor_devuelve_error_sin_inventar_r
 E   assert 200 == 502
 E    +  where 200 = <Response [200 OK]>.status_code
 ---------------------------- Captured stderr call -----------------------------
-{"fecha": "2026-12-31T09:03:49.140965+00:00", "evento": "peticion", "request_id": "95a43a62-bd11-4f0b-a320-e1e91f2b0255", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.775, "codigo_error": null, "error_tipo": null}
+{"fecha": "2026-12-31T09:17:03.839963+00:00", "evento": "peticion", "request_id": "94af5a45-210a-4d64-ac51-2e89edd95cb4", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.506, "codigo_error": null, "error_tipo": null}
 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
 ------------------------------ Captured log call ------------------------------
-INFO     sesion18.api:app.py:72 {"fecha": "2026-12-31T09:03:49.140965+00:00", "evento": "peticion", "request_id": "95a43a62-bd11-4f0b-a320-e1e91f2b0255", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.775, "codigo_error": null, "error_tipo": null}
+INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:17:03.839963+00:00", "evento": "peticion", "request_id": "94af5a45-210a-4d64-ac51-2e89edd95cb4", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.506, "codigo_error": null, "error_tipo": null}
 INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
 _____ test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo] _____
 tests\test_api.py:188: in test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos
     assert evento["estado"] == estado
 E   assert 200 == 502
 ---------------------------- Captured stderr call -----------------------------
-{"fecha": "2026-12-31T09:03:49.501943+00:00", "evento": "peticion", "request_id": "044655cd-a165-4c8a-aac2-5cb7f66661a5", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.403, "codigo_error": null, "error_tipo": null}
+{"fecha": "2026-12-31T09:17:04.292845+00:00", "evento": "peticion", "request_id": "0e201a11-591c-4b22-b2e0-fb6bc454b6ac", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.27, "codigo_error": null, "error_tipo": null}
 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
 ------------------------------ Captured log call ------------------------------
-INFO     sesion18.api:app.py:72 {"fecha": "2026-12-31T09:03:49.501943+00:00", "evento": "peticion", "request_id": "044655cd-a165-4c8a-aac2-5cb7f66661a5", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.403, "codigo_error": null, "error_tipo": null}
+INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:17:04.292845+00:00", "evento": "peticion", "request_id": "0e201a11-591c-4b22-b2e0-fb6bc454b6ac", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.27, "codigo_error": null, "error_tipo": null}
+INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+__________ test_respuesta_incompleta_del_sdk_produce_502[respuesta0] __________
+tests\test_bedrock.py:54: in test_respuesta_incompleta_del_sdk_produce_502
+    assert salida.status_code == 502
+E   assert 200 == 502
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+{"fecha": "2026-12-31T09:17:04.381262+00:00", "evento": "peticion", "request_id": "f8da2412-2697-43b8-bac0-33c5802ba4b6", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 3.595, "codigo_error": null, "error_tipo": null}
+HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+------------------------------ Captured log call ------------------------------
+INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:17:04.381262+00:00", "evento": "peticion", "request_id": "f8da2412-2697-43b8-bac0-33c5802ba4b6", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 3.595, "codigo_error": null, "error_tipo": null}
+INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+__________ test_respuesta_incompleta_del_sdk_produce_502[respuesta1] __________
+tests\test_bedrock.py:54: in test_respuesta_incompleta_del_sdk_produce_502
+    assert salida.status_code == 502
+E   assert 200 == 502
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+{"fecha": "2026-12-31T09:17:04.407049+00:00", "evento": "peticion", "request_id": "80e71455-8d4a-4de2-ba9d-fa6f985ef156", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.16, "codigo_error": null, "error_tipo": null}
+HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+------------------------------ Captured log call ------------------------------
+INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:17:04.407049+00:00", "evento": "peticion", "request_id": "80e71455-8d4a-4de2-ba9d-fa6f985ef156", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.16, "codigo_error": null, "error_tipo": null}
+INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+__________ test_respuesta_incompleta_del_sdk_produce_502[respuesta2] __________
+tests\test_bedrock.py:54: in test_respuesta_incompleta_del_sdk_produce_502
+    assert salida.status_code == 502
+E   assert 200 == 502
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+{"fecha": "2026-12-31T09:17:04.461186+00:00", "evento": "peticion", "request_id": "54582d9b-8463-4b23-aed5-3261b4a2b8d6", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 3.119, "codigo_error": null, "error_tipo": null}
+HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+------------------------------ Captured log call ------------------------------
+INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:17:04.461186+00:00", "evento": "peticion", "request_id": "54582d9b-8463-4b23-aed5-3261b4a2b8d6", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 3.119, "codigo_error": null, "error_tipo": null}
+INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+______ test_errores_del_sdk_se_traducen_sin_exponer_detalles[fallo1-502] ______
+tests\test_bedrock.py:75: in test_errores_del_sdk_se_traducen_sin_exponer_detalles
+    assert salida.status_code == estado
+E   assert 200 == 502
+E    +  where 200 = <Response [200 OK]>.status_code
+---------------------------- Captured stderr call -----------------------------
+{"fecha": "2026-12-31T09:17:04.499290+00:00", "evento": "peticion", "request_id": "86e21e62-d78d-455f-91eb-73a9b09267c9", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.352, "codigo_error": null, "error_tipo": null}
+HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+------------------------------ Captured log call ------------------------------
+INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:17:04.499290+00:00", "evento": "peticion", "request_id": "86e21e62-d78d-455f-91eb-73a9b09267c9", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.352, "codigo_error": null, "error_tipo": null}
 INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
 _________ test_fallo_controlado_en_staging_devuelve_502_sin_resultado _________
-tests\test_config_y_demo.py:73: in test_fallo_controlado_en_staging_devuelve_502_sin_resultado
+tests\test_config_y_demo.py:82: in test_fallo_controlado_en_staging_devuelve_502_sin_resultado
     assert respuesta.status_code == 502
 E   assert 200 == 502
 E    +  where 200 = <Response [200 OK]>.status_code
 ---------------------------- Captured stderr call -----------------------------
-{"fecha": "2026-12-31T09:03:49.709515+00:00", "evento": "peticion", "request_id": "bdd76819-2a4b-4bf7-ac54-2e144e1196c4", "version": "desarrollo-local", "entorno": "staging", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.009, "codigo_error": null, "error_tipo": null}
+{"fecha": "2026-12-31T09:17:04.606065+00:00", "evento": "peticion", "request_id": "1d78eccf-36a0-46eb-94c5-baeddeaeff75", "version": "desarrollo-local", "entorno": "staging", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.284, "codigo_error": null, "error_tipo": null}
 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
 ------------------------------ Captured log call ------------------------------
-INFO     sesion18.api:app.py:72 {"fecha": "2026-12-31T09:03:49.709515+00:00", "evento": "peticion", "request_id": "bdd76819-2a4b-4bf7-ac54-2e144e1196c4", "version": "desarrollo-local", "entorno": "staging", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 2.009, "codigo_error": null, "error_tipo": null}
+INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:17:04.606065+00:00", "evento": "peticion", "request_id": "1d78eccf-36a0-46eb-94c5-baeddeaeff75", "version": "desarrollo-local", "entorno": "staging", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.284, "codigo_error": null, "error_tipo": null}
 INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
 =========================== short test summary info ===========================
 FAILED tests/test_api.py::test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo]
 FAILED tests/test_api.py::test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo]
+FAILED tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta0]
+FAILED tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta1]
+FAILED tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta2]
+FAILED tests/test_bedrock.py::test_errores_del_sdk_se_traducen_sin_exponer_detalles[fallo1-502]
 FAILED tests/test_config_y_demo.py::test_fallo_controlado_en_staging_devuelve_502_sin_resultado
-3 failed, 38 passed in 1.32s
+7 failed, 40 passed in 1.42s

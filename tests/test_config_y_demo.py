@@ -8,7 +8,14 @@ from config import Configuracion
 
 
 def test_configuracion_por_defecto_no_necesita_claves(monkeypatch):
-    for variable in ("APP_ENV", "APP_VERSION", "API_MODE", "SIMULAR_FALLO_PROVEEDOR"):
+    for variable in (
+        "APP_ENV",
+        "APP_VERSION",
+        "API_MODE",
+        "SIMULAR_FALLO_PROVEEDOR",
+        "BEDROCK_MODEL_ID",
+        "AWS_REGION",
+    ):
         monkeypatch.delenv(variable, raising=False)
 
     assert Configuracion.desde_entorno() == Configuracion()
@@ -18,6 +25,7 @@ def test_staging_lee_configuracion_externa_y_anuncia_la_version(monkeypatch):
     monkeypatch.setenv("APP_ENV", "staging")
     monkeypatch.setenv("APP_VERSION", "commit-ficticio-a")
     monkeypatch.setenv("API_MODE", "demo")
+    monkeypatch.delenv("BEDROCK_MODEL_ID", raising=False)
 
     with TestClient(crear_app()) as cliente:
         salud = cliente.get("/health").json()
@@ -34,6 +42,7 @@ def test_staging_lee_configuracion_externa_y_anuncia_la_version(monkeypatch):
 )
 def test_configuracion_invalida_impide_arrancar(monkeypatch, variable, valor):
     # Aísla la configuración aunque la terminal tenga otros valores exportados.
+    monkeypatch.delenv("BEDROCK_MODEL_ID", raising=False)
     monkeypatch.setenv("APP_ENV", "local")
     monkeypatch.setenv("APP_VERSION", "version-pruebas")
     monkeypatch.setenv("API_MODE", "demo")

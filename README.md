@@ -162,7 +162,8 @@ aplicación, no una medición de latencia de red del cliente.
 
 `crear_app(configuracion, proveedor)` permite proporcionar otros objetos. Así
 cada test puede usar una app aislada y decidir exactamente qué hará el proveedor.
-Más adelante conectaremos un proveedor de IA real mediante esa misma interfaz.
+El adaptador opcional `ProveedorBedrock` implementa esa misma interfaz para un
+modelo real. Sus tests usan respuestas del SDK simuladas, sin consumir inferencias.
 
 ## Cómo funcionan los tests
 
@@ -197,13 +198,15 @@ longitud, respuestas válidas, fallos, timeout simulado, salida inválida, error
 inesperado, correlación de logs y configuración local/staging. Otros casos
 recorren la aplicación con el proveedor de demo, sin sustituirlo por un mock.
 
-## Configuración y alcance de este paso
+## Configuración del servicio
 
 | Variable | Predeterminado | Uso |
 |---|---|---|
 | `APP_ENV` | `local` | `local` o `staging` |
 | `APP_VERSION` | `desarrollo-local` | Versión anunciada en respuestas y logs |
-| `API_MODE` | `demo` | Modo implementado en este paso |
+| `API_MODE` | `demo` | `demo` o adaptador opcional `real` con Bedrock |
+| `BEDROCK_MODEL_ID` | Vacío | Modelo o perfil de inferencia, obligatorio en modo real |
+| `AWS_REGION` | Vacío | Región del cliente Bedrock, obligatoria en modo real |
 
 Ejemplo para comprobar la configuración de staging en local:
 
@@ -222,11 +225,16 @@ Remove-Item Env:APP_ENV, Env:APP_VERSION, Env:API_MODE -ErrorAction SilentlyCont
 ```
 
 `.env.example` es una plantilla documental, no se carga automáticamente.
-No se necesitan claves. Si se configura `API_MODE=real`, la aplicación rechaza
-el arranque porque ese proveedor aún no está implementado.
+En modo demo no se necesitan credenciales. Para el adaptador real se requieren
+modelo y región externos al código y una identidad temporal con permiso
+`bedrock:InvokeModel` sobre el modelo o perfil elegido. En el ensayo de CI y
+staging utilizo exclusivamente la demo. El rol de la tarea de ese ensayo no
+incluye permisos de inferencia; activar el adaptador real exige configurar un
+rol de tarea apropiado o un perfil local autorizado, sin escribir claves en Git.
 
-El `504` se verifica con una excepción simulada; no hay un cliente de IA con un
-timeout real. La inyección `SIMULAR_FALLO_PROVEEDOR=true` solo se admite con
+El adaptador Bedrock fija conexión a 2 s, lectura a 10 s y un único intento del
+SDK. Su traducción a `504` se verifica con una excepción simulada, sin provocar
+un timeout real del servicio. La inyección `SIMULAR_FALLO_PROVEEDOR=true` solo se admite con
 `APP_ENV=staging`: mantiene `/health` disponible y hace que la clasificación
 devuelva `502`, para ensayar la vigilancia y la recuperación.
 
@@ -288,8 +296,8 @@ solo el `sub` real, `aud` e identificador del repositorio, sin publicar el token
 `aws/laboratorio.py` comprueba la cuenta `398915901237`, región `eu-north-1`, y
 crea ECR, un cluster y servicio ECS, un grupo de seguridad, logs, métricas,
 dashboard y roles dedicados. Reutiliza la VPC por defecto sin modificarla.
-Las herramientas de operación están fijadas en `requirements-ops.txt` y no se
-incluyen en la imagen de la API.
+Las herramientas de operación están fijadas en `requirements-ops.txt`. Sus scripts
+no se incluyen en la imagen; el SDK también es dependencia del adaptador Bedrock.
 
 La confianza exige `aud=sts.amazonaws.com` y el `sub` exacto observado para el
 repositorio y `environment:staging`, incluidos los IDs inmutables si los emite

@@ -23,6 +23,7 @@ from modelos import (
 from proveedor import (
     ErrorProveedor,
     Proveedor,
+    ProveedorBedrock,
     ProveedorDemo,
     ProveedorFalloControlado,
     TiempoProveedorAgotado,
@@ -41,9 +42,12 @@ def crear_app(
     cfg = configuracion if configuracion is not None else Configuracion.desde_entorno()
     clasificador = proveedor
     if clasificador is None:
-        clasificador = (
-            ProveedorFalloControlado() if cfg.simular_fallo_proveedor else ProveedorDemo()
-        )
+        if cfg.simular_fallo_proveedor:
+            clasificador = ProveedorFalloControlado()
+        elif cfg.modo == "real":
+            clasificador = ProveedorBedrock(cfg.modelo, cfg.region_modelo)
+        else:
+            clasificador = ProveedorDemo()
     api = FastAPI(title="Clasificador de incidencias - Sesión 18", version="0.1.0")
 
     def error(request: Request, estado: int, codigo: str, mensaje: str) -> JSONResponse:

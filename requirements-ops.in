@@ -1,2 +1,2 @@
-# SDK para preparar y operar el laboratorio AWS. No forma parte de la imagen.
+# SDK para operar el laboratorio, con las mismas versiones que el adaptador real.
 boto3[crt]>=1.42,<2

@@ -1,6 +1,6 @@
 --- a/app.py
 +++ b/app.py
-@@ -121,7 +121,17 @@
+@@ -125,7 +125,17 @@
                  request, 504, "tiempo_agotado", "El proveedor tardó demasiado en responder."
              )
          except ErrorProveedor:

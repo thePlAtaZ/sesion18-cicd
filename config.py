@@ -10,14 +10,18 @@ class Configuracion:
     version: str = "desarrollo-local"
     modo: str = "demo"
     simular_fallo_proveedor: bool = False
+    modelo: str = ""
+    region_modelo: str = ""
 
     def __post_init__(self) -> None:
         if self.entorno not in {"local", "staging"}:
             raise ValueError("APP_ENV debe ser local o staging.")
         if not self.version.strip() or len(self.version) > 128:
             raise ValueError("APP_VERSION debe tener entre 1 y 128 caracteres.")
-        if self.modo != "demo":
-            raise ValueError("Este primer paso solo implementa API_MODE=demo.")
+        if self.modo not in {"demo", "real"}:
+            raise ValueError("API_MODE debe ser demo o real.")
+        if self.modo == "real" and (not self.modelo or not self.region_modelo):
+            raise ValueError("API_MODE=real exige BEDROCK_MODEL_ID y AWS_REGION.")
         if self.simular_fallo_proveedor and self.entorno != "staging":
             raise ValueError("SIMULAR_FALLO_PROVEEDOR solo se admite en staging.")
 
@@ -31,4 +35,6 @@ class Configuracion:
             version=os.environ.get("APP_VERSION", "desarrollo-local").strip(),
             modo=os.environ.get("API_MODE", "demo").strip(),
             simular_fallo_proveedor=fallo == "true",
+            modelo=os.environ.get("BEDROCK_MODEL_ID", "").strip(),
+            region_modelo=os.environ.get("AWS_REGION", "").strip(),
         )
