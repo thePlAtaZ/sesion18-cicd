@@ -118,7 +118,9 @@ def main() -> None:
     )
     cambios = ROOT / "cambios"
     cambios.mkdir(exist_ok=True)
-    (cambios / "01-ocultar-fallo-proveedor.patch").write_text(parche, encoding="utf-8")
+    (cambios / "01-ocultar-fallo-proveedor.patch").write_text(
+        parche, encoding="utf-8", newline="\n"
+    )
     if not comprobado:
         raise SystemExit("La demostración no produjo el fallo esperado. Revisa las evidencias.")
     print(f"Fallo detectado: {fallos} de {total} tests fallaron; análisis y formato correctos.")

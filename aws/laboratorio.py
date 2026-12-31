@@ -93,6 +93,16 @@ def preparar(s, sub):
     ):
         raise ValueError("El sub debe ser el observado para thePlAtaZ/sesion18-cicd y staging.")
     if MANIFIESTO.exists():
+        cfg = json.loads(MANIFIESTO.read_text(encoding="utf-8"))
+        if (
+            cfg.get("cuenta") == CUENTA
+            and cfg.get("nombre") == NOMBRE
+            and cfg.get("oidc_sub") == sub
+            and cfg.get("cluster_arn")
+            and not cfg.get("estado")
+        ):
+            completar_preparacion(s, cfg)
+            return
         raise RuntimeError(
             "Ya hay un manifiesto de infraestructura: revisa su estado antes de preparar otra vez."
         )
@@ -240,29 +250,45 @@ def preparar(s, sub):
     ]
     config["cluster_arn"] = cluster["clusterArn"]
     guardar(MANIFIESTO.name, config)
+    completar_preparacion(s, config)
+
+
+def completar_preparacion(s, config):
+    ecs, iam = cliente(s, "ecs"), cliente(s, "iam")
+    sg, sub = config["security_group"], config["oidc_sub"]
+    provider = config["oidc_provider"]
+    repo = {"repositoryArn": config["repositorio_arn"]}
+    # En una cuenta que estrena ECS puede faltar la propagación del rol vinculado.
+    try:
+        iam.get_role(RoleName="AWSServiceRoleForECS")
+    except iam.exceptions.NoSuchEntityException:
+        iam.create_service_linked_role(AWSServiceName="ecs.amazonaws.com")
     td = esperar_consistencia(
         lambda: registrar_tarea(ecs, config, config["repositorio"] + ":bootstrap", False),
         {"InvalidParameterException"},
     )
-    ecs.create_service(
-        cluster=NOMBRE,
-        serviceName=NOMBRE,
-        taskDefinition=td,
-        desiredCount=0,
-        launchType="FARGATE",
-        networkConfiguration={
-            "awsvpcConfiguration": {
-                "subnets": config["subredes"],
-                "securityGroups": [sg],
-                "assignPublicIp": "ENABLED",
-            }
-        },
-        deploymentConfiguration={
-            "minimumHealthyPercent": 100,
-            "maximumPercent": 200,
-            "deploymentCircuitBreaker": {"enable": True, "rollback": True},
-        },
-        tags=[{"key": "Proyecto", "value": "s18"}],
+    esperar_consistencia(
+        lambda: ecs.create_service(
+            cluster=NOMBRE,
+            serviceName=NOMBRE,
+            taskDefinition=td,
+            desiredCount=0,
+            launchType="FARGATE",
+            networkConfiguration={
+                "awsvpcConfiguration": {
+                    "subnets": config["subredes"],
+                    "securityGroups": [sg],
+                    "assignPublicIp": "ENABLED",
+                }
+            },
+            deploymentConfiguration={
+                "minimumHealthyPercent": 100,
+                "maximumPercent": 200,
+                "deploymentCircuitBreaker": {"enable": True, "rollback": True},
+            },
+            tags=[{"key": "Proyecto", "value": "s18"}],
+        ),
+        {"InvalidParameterException"},
     )
     servicio_arn = f"arn:aws:ecs:{REGION}:{CUENTA}:service/{NOMBRE}/{NOMBRE}"
     confianza_gh = {
