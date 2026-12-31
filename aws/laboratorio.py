@@ -551,6 +551,17 @@ def desplegar(s, cfg, commit, fallo=False):
     print(json.dumps(informe))
 
 
+def buscar_logs(logs, request_id, inicio_ms):
+    patron = '{ $.request_id = "' + request_id + '" }'
+    paginas = logs.get_paginator("filter_log_events").paginate(
+        logGroupName=GRUPO_LOGS,
+        filterPattern=patron,
+        startTime=inicio_ms,
+        PaginationConfig={"MaxItems": 1},
+    )
+    return [evento for pagina in paginas for evento in pagina.get("events", [])]
+
+
 def observar(s, cfg):
     abrir_acceso(s, cfg)
     tarea, url = obtener_tarea(s, cfg)
@@ -568,10 +579,10 @@ def observar(s, cfg):
         estado = respuesta.status
     rid = cuerpo["request_id"]
     eventos = []
+    inicio_busqueda = int((time.time() - 300) * 1000)
+    logs = cliente(s, "logs")
     for _ in range(12):
-        eventos = cliente(s, "logs").filter_log_events(
-            logGroupName=GRUPO_LOGS, filterPattern='"' + rid + '"'
-        )["events"]
+        eventos = buscar_logs(logs, rid, inicio_busqueda)
         if eventos:
             break
         time.sleep(5)
