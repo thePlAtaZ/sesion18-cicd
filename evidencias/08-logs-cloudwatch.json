@@ -1,0 +1,902 @@
+{
+  "fecha_exportacion_utc": "2026-12-31T10:03:21.505302+00:00",
+  "grupo": "/s18/clasificador",
+  "eventos": [
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710168411,
+      "message": "INFO:     Started server process [1]",
+      "ingestionTime": 1798710169577,
+      "eventId": "40112577151739816782826992869372344413207650507702730752"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710168411,
+      "message": "INFO:     Waiting for application startup.",
+      "ingestionTime": 1798710169577,
+      "eventId": "40112577151739816782826992869372344413207650507702730753"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710168412,
+      "message": "INFO:     Application startup complete.",
+      "ingestionTime": 1798710169577,
+      "eventId": "40112577151762117528025523492513880131480298869208711170"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710168412,
+      "message": "INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)",
+      "ingestionTime": 1798710169577,
+      "eventId": "40112577151762117528025523492513880131480298869208711171"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710181118,
+      "message": "{\"fecha\": \"2026-12-31T09:43:01.118187+00:00\", \"evento\": \"peticion\", \"request_id\": \"b5ce60fd-b832-42ac-8238-7f130997a301\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 1.259, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710184543,
+      "eventId": "40112577435115386020555621146959810701080117141368668160"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710196004,
+      "message": "{\"fecha\": \"2026-12-31T09:43:16.004575+00:00\", \"evento\": \"peticion\", \"request_id\": \"5a87f9a5-356d-456f-95d9-05cfa47eecc5\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.478, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710199537,
+      "eventId": "40112577767084279045882477249986828155094715239463911424"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710211002,
+      "message": "{\"fecha\": \"2026-12-31T09:43:31.001996+00:00\", \"evento\": \"peticion\", \"request_id\": \"e7e75462-fc62-4cbb-81cc-14d8020db0b4\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.416, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710214537,
+      "eventId": "40112578101550855533444763144873867136421041802483728384"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710225997,
+      "message": "{\"fecha\": \"2026-12-31T09:43:45.997499+00:00\", \"evento\": \"peticion\", \"request_id\": \"b76922e6-7be6-4c3e-86dc-7fca6b71bad9\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.401, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710229545,
+      "eventId": "40112578435950529785411457170345503388828451904988053504"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710240994,
+      "message": "{\"fecha\": \"2026-12-31T09:44:00.994343+00:00\", \"evento\": \"peticion\", \"request_id\": \"e0c7a60e-3972-4d76-99c2-463a5ad7d09c\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.445, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710244524,
+      "eventId": "40112578770394805527775212442064860790973393295142617088"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710255998,
+      "message": "{\"fecha\": \"2026-12-31T09:44:15.997871+00:00\", \"evento\": \"peticion\", \"request_id\": \"55bed181-341d-413e-82bd-20fb91d9cd4d\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.385, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710259539,
+      "eventId": "40112579104995186486528682075818894583684243462335037440"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710271012,
+      "message": "{\"fecha\": \"2026-12-31T09:44:31.012462+00:00\", \"evento\": \"peticion\", \"request_id\": \"30515ace-24a5-4706-b0e7-9933eafede72\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.446, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710274572,
+      "eventId": "40112579439818574897267457941009674575302033109891612672"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710279109,
+      "message": "{\"fecha\": \"2026-12-31T09:44:39.109569+00:00\", \"evento\": \"peticion\", \"request_id\": \"50a9ff24-a464-4ed9-9367-e695fa60e903\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.383, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710279524,
+      "eventId": "40112579620387708769769913524010964164429161063353548800"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710279407,
+      "message": "{\"fecha\": \"2026-12-31T09:44:39.407354+00:00\", \"evento\": \"peticion\", \"request_id\": \"7a684c64-aac4-4bdc-9942-3758e1224ff8\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 1.256, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710279524,
+      "eventId": "40112579627033330838932039220188608209678372792135712769"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710279704,
+      "message": "{\"fecha\": \"2026-12-31T09:44:39.703902+00:00\", \"evento\": \"peticion\", \"request_id\": \"b92d9ce8-fb88-4cce-95ea-ec50b4aa8776\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 422, \"duracion_ms\": 0.788, \"codigo_error\": \"entrada_invalida\", \"error_tipo\": null}",
+      "ingestionTime": 1798710284524,
+      "eventId": "40112579633656652162895634299269348945525416971668094976"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710286002,
+      "message": "{\"fecha\": \"2026-12-31T09:44:46.001779+00:00\", \"evento\": \"peticion\", \"request_id\": \"819c3e1c-0363-4c26-b491-aa23e1e4f5b6\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.402, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710289522,
+      "eventId": "40112579774106745423241498850703691956182195181977206784"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710301097,
+      "message": "{\"fecha\": \"2026-12-31T09:45:01.097103+00:00\", \"evento\": \"peticion\", \"request_id\": \"0192f77f-0e29-4777-bb87-b92d02dc3460\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.43, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710304546,
+      "eventId": "40112580110736494195061255190348165267088283723534106624"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710316098,
+      "message": "{\"fecha\": \"2026-12-31T09:45:16.098086+00:00\", \"evento\": \"peticion\", \"request_id\": \"7e39a97f-3281-4361-a6b9-7173d14e4374\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.437, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710319548,
+      "eventId": "40112580445269972918219132954661870962681750410855579648"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710331093,
+      "message": "{\"fecha\": \"2026-12-31T09:45:31.092825+00:00\", \"evento\": \"peticion\", \"request_id\": \"9aa60eb0-1e50-45da-916e-2c3d7b92e94f\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.47, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710334528,
+      "eventId": "40112580779669647170185826980099521437942638629830524928"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710345919,
+      "message": "{\"fecha\": \"2026-12-31T09:45:45.919634+00:00\", \"evento\": \"peticion\", \"request_id\": \"a7a3b505-cd19-4b5c-a336-d01f8a0f8948\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.456, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710349541,
+      "eventId": "40112581110300495483600845694658120274096836083834421248"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710361008,
+      "message": "{\"fecha\": \"2026-12-31T09:46:01.008672+00:00\", \"evento\": \"peticion\", \"request_id\": \"029cdcfa-4ec5-440f-a708-42df70e77b6d\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.384, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710364543,
+      "eventId": "40112581446796439784229418295426571766464352428664356864"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710370656,
+      "message": "INFO:     Started server process [1]",
+      "ingestionTime": 1798710373339,
+      "eventId": "40112581661954029459652870375597088780899584721326505984"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710370729,
+      "message": "INFO:     Waiting for application startup.",
+      "ingestionTime": 1798710373339,
+      "eventId": "40112581663581983859145605864929196214802915111263076353"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710370730,
+      "message": "INFO:     Application startup complete.",
+      "ingestionTime": 1798710373339,
+      "eventId": "40112581663604284604344136488070731933075563472769056770"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710370730,
+      "message": "INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)",
+      "ingestionTime": 1798710373339,
+      "eventId": "40112581663604284604344136488070731933075563472769056771"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710375997,
+      "message": "{\"fecha\": \"2026-12-31T09:46:15.997438+00:00\", \"evento\": \"peticion\", \"request_id\": \"d26c07f9-9ade-4793-88a1-231614e7dcc9\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.414, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710379542,
+      "eventId": "40112581781062309565004928582038368611254982895765749760"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710383843,
+      "message": "{\"fecha\": \"2026-12-31T09:46:23.843168+00:00\", \"evento\": \"peticion\", \"request_id\": \"edd73a66-a4fd-4cca-bc75-513f27c30718\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 1.089, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710388324,
+      "eventId": "40112581956033956392676197761144433874181093584193519616"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710391002,
+      "message": "{\"fecha\": \"2026-12-31T09:46:31.002321+00:00\", \"evento\": \"peticion\", \"request_id\": \"43085ae7-9956-4c77-87f5-2aae2f33da92\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.586, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710394537,
+      "eventId": "40112582115684991268956928838909436337524091211478597632"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710398840,
+      "message": "{\"fecha\": \"2026-12-31T09:46:38.840474+00:00\", \"evento\": \"peticion\", \"request_id\": \"cbe291ba-a8fa-4819-b0fb-8f57960eca97\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.431, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710403327,
+      "eventId": "40112582290478232135039953032893226244028396032074973184"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710405093,
+      "message": "INFO:     Shutting down",
+      "ingestionTime": 1798710409535,
+      "eventId": "40112582429924791861451939544420881032919183541060173824"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710405196,
+      "message": "INFO:     Waiting for application shutdown.",
+      "ingestionTime": 1798710409535,
+      "eventId": "40112582432221768616900593727999060015001964776176156673"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710405197,
+      "message": "INFO:     Application shutdown complete.",
+      "ingestionTime": 1798710409535,
+      "eventId": "40112582432244069362099124351140595733274613137682137090"
+    },
+    {
+      "logStreamName": "ecs/api/e2ef5261262940f18e868c7241c02c66",
+      "timestamp": 1798710405197,
+      "message": "INFO:     Finished server process [1]",
+      "ingestionTime": 1798710409535,
+      "eventId": "40112582432244069362099124351140595733274613137682137091"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710413835,
+      "message": "{\"fecha\": \"2026-12-31T09:46:53.835737+00:00\", \"evento\": \"peticion\", \"request_id\": \"34423007-58a8-49a7-ab40-f22deab74968\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.361, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710418331,
+      "eventId": "40112582624877906387006647058359651034969792222654693376"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710428752,
+      "message": "{\"fecha\": \"2026-12-31T09:47:08.752173+00:00\", \"evento\": \"peticion\", \"request_id\": \"514447a7-60da-4d68-845c-1c6e18bc77aa\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.415, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710433323,
+      "eventId": "40112582957538122513487952478772416397611653846934355968"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710443835,
+      "message": "{\"fecha\": \"2026-12-31T09:47:23.835324+00:00\", \"evento\": \"peticion\", \"request_id\": \"54fc8bfe-6b5c-4c24-80bf-dbeb19fe9e47\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.36, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710448366,
+      "eventId": "40112583293900262342925341340741378327609599534253211648"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710458746,
+      "message": "{\"fecha\": \"2026-12-31T09:47:38.746091+00:00\", \"evento\": \"peticion\", \"request_id\": \"6bd2daf5-4e44-4b52-9a1e-94b776a2dddb\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.392, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710463321,
+      "eventId": "40112583626426673998215463022259859137866357270334865408"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710473830,
+      "message": "{\"fecha\": \"2026-12-31T09:47:53.829938+00:00\", \"evento\": \"peticion\", \"request_id\": \"aea813b6-c9f8-45f0-9630-18885c3e4383\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.419, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710478326,
+      "eventId": "40112583962811114572851382507324541562079526210194833408"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710474881,
+      "message": "{\"fecha\": \"2026-12-31T09:47:54.880943+00:00\", \"evento\": \"peticion\", \"request_id\": \"4482ac26-a33a-4e50-91c1-a32211030abd\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.363, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710478326,
+      "eventId": "40112583986249197776507067429078581466632954152980250625"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710475145,
+      "message": "{\"fecha\": \"2026-12-31T09:47:55.145724+00:00\", \"evento\": \"peticion\", \"request_id\": \"32c62bee-fcda-4a98-84f6-24e7dc2e5e42\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 1.108, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710478326,
+      "eventId": "40112583992136594508919151938444011090612121590559080450"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710475414,
+      "message": "{\"fecha\": \"2026-12-31T09:47:55.414180+00:00\", \"evento\": \"peticion\", \"request_id\": \"a893eaca-3633-4f44-831e-b1b6d0795d64\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 422, \"duracion_ms\": 0.722, \"codigo_error\": \"entrada_invalida\", \"error_tipo\": null}",
+      "ingestionTime": 1798710478326,
+      "eventId": "40112583998135494967323889563517119305954530835667812355"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710488747,
+      "message": "{\"fecha\": \"2026-12-31T09:48:08.747522+00:00\", \"evento\": \"peticion\", \"request_id\": \"86ddbab8-4db8-4bb4-8e25-c895aa893b48\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.358, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710493322,
+      "eventId": "40112584295471330699332687927741840672770145898952785920"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710503838,
+      "message": "{\"fecha\": \"2026-12-31T09:48:23.838772+00:00\", \"evento\": \"peticion\", \"request_id\": \"3afc85bd-1bbd-4635-82d9-13c5c2c9d315\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.355, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710508327,
+      "eventId": "40112584632011876490358321774797451964720201379184771072"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710518750,
+      "message": "{\"fecha\": \"2026-12-31T09:48:38.749922+00:00\", \"evento\": \"peticion\", \"request_id\": \"974c3b2d-fa87-41a6-922c-36f2d0813392\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.363, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710523325,
+      "eventId": "40112584964560588890846974079509903632665837392506322944"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710533752,
+      "message": "{\"fecha\": \"2026-12-31T09:48:53.751906+00:00\", \"evento\": \"peticion\", \"request_id\": \"6cb09b48-b71f-485a-86d3-38ddce30c075\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.367, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710538330,
+      "eventId": "40112585299116368359203382466968653405131404163232956416"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710548746,
+      "message": "{\"fecha\": \"2026-12-31T09:49:08.746751+00:00\", \"evento\": \"peticion\", \"request_id\": \"d40cf223-3884-44cb-aa8e-ca75d7c6cfd3\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.357, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710553323,
+      "eventId": "40112585633493741865971545869280453620989507446170845184"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710557607,
+      "message": "INFO:     Started server process [1]",
+      "ingestionTime": 1798710558246,
+      "eventId": "40112585831100645070151397532380073443910359843591553024"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710557607,
+      "message": "INFO:     Waiting for application startup.",
+      "ingestionTime": 1798710558246,
+      "eventId": "40112585831100645070151397532380073443910359843591553025"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710557608,
+      "message": "INFO:     Application startup complete.",
+      "ingestionTime": 1798710558246,
+      "eventId": "40112585831122945815349928155521609162183008205097533442"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710557608,
+      "message": "INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)",
+      "ingestionTime": 1798710558246,
+      "eventId": "40112585831122945815349928155521609162183008205097533443"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710563752,
+      "message": "{\"fecha\": \"2026-12-31T09:49:23.751870+00:00\", \"evento\": \"peticion\", \"request_id\": \"4124e4d3-0e0a-49bb-b35a-ddbbb4230f9a\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.356, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710568308,
+      "eventId": "40112585968138724315122076749280959465521769938319507456"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710571204,
+      "message": "{\"fecha\": \"2026-12-31T09:49:31.204530+00:00\", \"evento\": \"peticion\", \"request_id\": \"f7be4cf3-4be9-4856-88b3-dd56b7914995\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.831, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710573233,
+      "eventId": "40112586134323877534572280405959003383260561950653284352"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710578829,
+      "message": "{\"fecha\": \"2026-12-31T09:49:38.829786+00:00\", \"evento\": \"peticion\", \"request_id\": \"74e9b414-9b3a-498a-8851-6b8fcbc9e75e\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 80.495, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710583325,
+      "eventId": "40112586304367059673368281872369581775641880057678528512"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710586107,
+      "message": "{\"fecha\": \"2026-12-31T09:49:46.107634+00:00\", \"evento\": \"peticion\", \"request_id\": \"369ebeb9-486d-4053-9471-eae4ebb64a16\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.422, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710588235,
+      "eventId": "40112586466671883228274157102402477397173397532520939520"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710590054,
+      "message": "INFO:     Shutting down",
+      "ingestionTime": 1798710593320,
+      "eventId": "40112586554692924526874526648191161421722750191182348288"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710590154,
+      "message": "INFO:     Waiting for application shutdown.",
+      "ingestionTime": 1798710593320,
+      "eventId": "40112586556922999046727588962344733248987586341780389889"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710590154,
+      "message": "INFO:     Application shutdown complete.",
+      "ingestionTime": 1798710593320,
+      "eventId": "40112586556922999046727588962344733248987586341780389890"
+    },
+    {
+      "logStreamName": "ecs/api/a8aa12abbd83419da307795bca529693",
+      "timestamp": 1798710590154,
+      "message": "INFO:     Finished server process [1]",
+      "ingestionTime": 1798710593320,
+      "eventId": "40112586556922999046727588962344733248987586341780389891"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710601114,
+      "message": "{\"fecha\": \"2026-12-31T09:50:01.114322+00:00\", \"evento\": \"peticion\", \"request_id\": \"15ff52e9-2ad7-4305-8dfb-e6c5d9cb1af7\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.325, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710603236,
+      "eventId": "40112586801339166422623218605564277144949047661504364544"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710616194,
+      "message": "{\"fecha\": \"2026-12-31T09:50:16.193945+00:00\", \"evento\": \"peticion\", \"request_id\": \"e360aee7-c4c6-4de7-8f4b-3051e3963a13\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.331, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710618236,
+      "eventId": "40112587137634404016465015598056720223287634564243587072"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710631196,
+      "message": "{\"fecha\": \"2026-12-31T09:50:31.196577+00:00\", \"evento\": \"peticion\", \"request_id\": \"129354ba-ed51-420e-b457-5a577b061438\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.315, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710633234,
+      "eventId": "40112587472190183484821423985506750624626589480257585152"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710646117,
+      "message": "{\"fecha\": \"2026-12-31T09:50:46.117746+00:00\", \"evento\": \"peticion\", \"request_id\": \"55293606-651f-4583-88fc-753b6d95092a\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.312, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710648233,
+      "eventId": "40112587804939602592096851898493676036382604555675369472"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710648579,
+      "message": "{\"fecha\": \"2026-12-31T09:50:48.579710+00:00\", \"evento\": \"peticion\", \"request_id\": \"3254eccb-277e-417b-a4e1-2211e76d9329\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 502, \"duracion_ms\": 0.925, \"codigo_error\": \"fallo_proveedor\", \"error_tipo\": null}",
+      "ingestionTime": 1798710653216,
+      "eventId": "40112587859844037270879246078978955144977216795924889600"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710661114,
+      "message": "{\"fecha\": \"2026-12-31T09:51:01.113892+00:00\", \"evento\": \"peticion\", \"request_id\": \"ed049629-d110-47fb-bb65-4f60de0b2a07\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.316, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710663238,
+      "eventId": "40112588139383878334460607170245218599327358235755216896"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710676110,
+      "message": "{\"fecha\": \"2026-12-31T09:51:16.110510+00:00\", \"evento\": \"peticion\", \"request_id\": \"110c7295-25cb-4625-8f75-7715398cf768\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.315, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710678236,
+      "eventId": "40112588473805853331625831818846206900843637396203962368"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710691115,
+      "message": "{\"fecha\": \"2026-12-31T09:51:31.114784+00:00\", \"evento\": \"peticion\", \"request_id\": \"2b54ea04-affe-4b4a-9732-0a684291f3f7\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.307, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710693236,
+      "eventId": "40112588808428535035577832075723456747033262196216627200"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710706194,
+      "message": "{\"fecha\": \"2026-12-31T09:51:46.194659+00:00\", \"evento\": \"peticion\", \"request_id\": \"d72e734c-8f7d-49b8-9031-ec04f805b387\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.343, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710708230,
+      "eventId": "40112589144701471884221098445067418305049293303577444352"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710708407,
+      "message": "{\"fecha\": \"2026-12-31T09:51:48.407638+00:00\", \"evento\": \"peticion\", \"request_id\": \"ff6ce74f-3c3b-4b66-89b1-30b617d7de8b\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 502, \"duracion_ms\": 0.618, \"codigo_error\": \"fallo_proveedor\", \"error_tipo\": null}",
+      "ingestionTime": 1798710713215,
+      "eventId": "40112589194053021008569367463311988889926294627162128384"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710721111,
+      "message": "{\"fecha\": \"2026-12-31T09:52:01.111192+00:00\", \"evento\": \"peticion\", \"request_id\": \"597247ba-b1e9-4949-86fc-fbfbfa9c538d\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.314, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710723234,
+      "eventId": "40112589477361688010702403865493988689916804254281891840"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710736194,
+      "message": "{\"fecha\": \"2026-12-31T09:52:16.194050+00:00\", \"evento\": \"peticion\", \"request_id\": \"e4027da0-a584-4e5d-bf9e-d3d20f417725\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.321, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710738233,
+      "eventId": "40112589813723827840139792727410313208461448640266633216"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710751112,
+      "message": "{\"fecha\": \"2026-12-31T09:52:31.112218+00:00\", \"evento\": \"peticion\", \"request_id\": \"fdd5e07b-2464-49e7-9fad-18c5e15de1b1\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.31, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710753229,
+      "eventId": "40112590146406344711819628770969314016321546848832192512"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710766112,
+      "message": "{\"fecha\": \"2026-12-31T09:52:46.112685+00:00\", \"evento\": \"peticion\", \"request_id\": \"6571048c-0ffb-46cc-9104-bf2b8348a9a8\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.314, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710768231,
+      "eventId": "40112590480917522689778975912141042230235080252725133312"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710781106,
+      "message": "{\"fecha\": \"2026-12-31T09:53:01.106791+00:00\", \"evento\": \"peticion\", \"request_id\": \"778cbcfc-aa74-4326-ab11-dbcea8b7d04a\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.299, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710783232,
+      "eventId": "40112590815294896196547139314462582877106393923671687168"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710796116,
+      "message": "{\"fecha\": \"2026-12-31T09:53:16.116387+00:00\", \"evento\": \"peticion\", \"request_id\": \"d2f4e063-b3de-4ff9-b534-988077790e83\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.311, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710798236,
+      "eventId": "40112591150029081626491792687052419024535018595316334592"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710811109,
+      "message": "{\"fecha\": \"2026-12-31T09:53:31.109797+00:00\", \"evento\": \"peticion\", \"request_id\": \"b8d62c93-f119-49f9-be33-097636b2615f\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.307, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710813232,
+      "eventId": "40112591484384154388061425466226880298314704273076453376"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710826110,
+      "message": "{\"fecha\": \"2026-12-31T09:53:46.110505+00:00\", \"evento\": \"peticion\", \"request_id\": \"aca2d5f7-79c2-473b-b617-f33f55ec735a\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.312, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710828235,
+      "eventId": "40112591818917633111219303230541446411569302018652176384"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710841114,
+      "message": "{\"fecha\": \"2026-12-31T09:54:01.113980+00:00\", \"evento\": \"peticion\", \"request_id\": \"a0cfa913-f583-407b-99d0-fd030b45a78e\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.307, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710843233,
+      "eventId": "40112592153518014069972772864275042129054062662885376000"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710856111,
+      "message": "{\"fecha\": \"2026-12-31T09:54:16.111841+00:00\", \"evento\": \"peticion\", \"request_id\": \"8ac060fb-7bab-422e-a78e-584fc154163e\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.324, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710858225,
+      "eventId": "40112592487962289812336528136010611239658354360450744320"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710871193,
+      "message": "{\"fecha\": \"2026-12-31T09:54:31.193751+00:00\", \"evento\": \"peticion\", \"request_id\": \"27665291-eef1-47fc-848b-50d854ccd836\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.36, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710873219,
+      "eventId": "40112592824302128896575386374778655649659753404789293056"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710886115,
+      "message": "{\"fecha\": \"2026-12-31T09:54:46.115668+00:00\", \"evento\": \"peticion\", \"request_id\": \"92d1d186-b710-49e6-bfef-a020b9b7aaff\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.323, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710888231,
+      "eventId": "40112593157073848749049344910922870424807892255784960000"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710901118,
+      "message": "{\"fecha\": \"2026-12-31T09:55:01.117852+00:00\", \"evento\": \"peticion\", \"request_id\": \"7bf9650c-7e48-4dd3-ac47-b1a5731994c8\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.313, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710903234,
+      "eventId": "40112593491651928962604283921520844846550412355437658112"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710916110,
+      "message": "{\"fecha\": \"2026-12-31T09:55:16.110117+00:00\", \"evento\": \"peticion\", \"request_id\": \"e626a90f-f41e-487e-b363-30aa5d72d089\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.316, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710918236,
+      "eventId": "40112593825984700978975386077561001265868228018115772416"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710931108,
+      "message": "{\"fecha\": \"2026-12-31T09:55:31.108440+00:00\", \"evento\": \"peticion\", \"request_id\": \"41707c21-6942-42d6-97a4-791f0e52cb04\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.305, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710933233,
+      "eventId": "40112594160451277466537671972443830497292113327998304256"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710946116,
+      "message": "{\"fecha\": \"2026-12-31T09:55:46.115850+00:00\", \"evento\": \"peticion\", \"request_id\": \"e67c6f65-adde-47a6-a77c-84510e304216\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.325, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710948233,
+      "eventId": "40112594495140861406085264098745896596458399718460555264"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710961109,
+      "message": "{\"fecha\": \"2026-12-31T09:56:01.109772+00:00\", \"evento\": \"peticion\", \"request_id\": \"7eb5a8a2-4cc1-46f3-8028-bbde870c810c\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.308, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710963236,
+      "eventId": "40112594829495934167654896877928440845551981202898354176"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710976115,
+      "message": "{\"fecha\": \"2026-12-31T09:56:16.114973+00:00\", \"evento\": \"peticion\", \"request_id\": \"db779c08-e8c2-4c2f-95ab-18493d95cc90\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.313, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710978229,
+      "eventId": "40112595164140916616805427757938557880187380272041361408"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710991194,
+      "message": "{\"fecha\": \"2026-12-31T09:56:31.193956+00:00\", \"evento\": \"peticion\", \"request_id\": \"bcd38152-401c-4856-8b8e-1138d8c63090\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.315, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798710993232,
+      "eventId": "40112595500413853465448694127293213314359036094096146432"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711006110,
+      "message": "{\"fecha\": \"2026-12-31T09:56:46.110740+00:00\", \"evento\": \"peticion\", \"request_id\": \"af887bca-ab37-4361-9b5a-da15ad2d39cf\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.31, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711008233,
+      "eventId": "40112595833051768846731468924575029595421919695001550848"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711021114,
+      "message": "{\"fecha\": \"2026-12-31T09:57:01.114788+00:00\", \"evento\": \"peticion\", \"request_id\": \"f5a703b9-b4a1-4143-8a24-0590f550e9ea\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.311, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711023233,
+      "eventId": "40112596167652149805484938558310977815702744568934170624"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711036113,
+      "message": "{\"fecha\": \"2026-12-31T09:57:16.113357+00:00\", \"evento\": \"peticion\", \"request_id\": \"b78a64b6-c6b4-4128-aa91-7c5b2a96effc\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.315, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711038231,
+      "eventId": "40112596502141027038245755076336408058637486841674596352"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711051116,
+      "message": "{\"fecha\": \"2026-12-31T09:57:31.116091+00:00\", \"evento\": \"peticion\", \"request_id\": \"ad3c9fb2-1daa-4fa5-8045-a39e954e1aad\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.31, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711053227,
+      "eventId": "40112596836719107251800694086926014184491417690356908032"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711066112,
+      "message": "{\"fecha\": \"2026-12-31T09:57:46.111966+00:00\", \"evento\": \"peticion\", \"request_id\": \"3ec4047a-7d6a-469c-b3c1-9c442dc80998\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.315, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711068228,
+      "eventId": "40112597171141082248965918735530542329590339446354739200"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711081194,
+      "message": "{\"fecha\": \"2026-12-31T09:58:01.193932+00:00\", \"evento\": \"peticion\", \"request_id\": \"6c920138-afcc-4543-94fb-4434b01b6fe9\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.31, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711083225,
+      "eventId": "40112597507480921333204776974303018598792841781505425408"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711096117,
+      "message": "{\"fecha\": \"2026-12-31T09:58:16.117817+00:00\", \"evento\": \"peticion\", \"request_id\": \"96caae94-15d5-440e-b48c-fa4b2e8cf003\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.309, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711098239,
+      "eventId": "40112597840274941930877266133590758984304115490826682368"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711108544,
+      "message": "{\"fecha\": \"2026-12-31T09:58:28.544395+00:00\", \"evento\": \"peticion\", \"request_id\": \"6b3b26ee-b5c1-46cf-8fb9-2155550e0b15\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 502, \"duracion_ms\": 0.544, \"codigo_error\": \"fallo_proveedor\", \"error_tipo\": null}",
+      "ingestionTime": 1798711113231,
+      "eventId": "40112598117406302513017319931579795069127529649279598592"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711111113,
+      "message": "{\"fecha\": \"2026-12-31T09:58:31.113283+00:00\", \"evento\": \"peticion\", \"request_id\": \"607e86e1-8f33-478c-851a-f1c57aedc3d6\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.362, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711113231,
+      "eventId": "40112598174696916928042490782185055311561170358143287297"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711126117,
+      "message": "{\"fecha\": \"2026-12-31T09:58:46.116987+00:00\", \"evento\": \"peticion\", \"request_id\": \"ec9382f6-3b95-4372-a9fb-3bed2fc558f6\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.314, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711128235,
+      "eventId": "40112598509297297886795960415925411689226604913466408960"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711141113,
+      "message": "{\"fecha\": \"2026-12-31T09:59:01.112804+00:00\", \"evento\": \"peticion\", \"request_id\": \"27f4a94e-5068-424f-bd03-c870ecea7b4c\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.304, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711143235,
+      "eventId": "40112598843719272883961185064528843685605289080465981440"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711156194,
+      "message": "{\"fecha\": \"2026-12-31T09:59:16.193961+00:00\", \"evento\": \"peticion\", \"request_id\": \"047c8443-f3aa-4438-8aa7-cd102ee1822f\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.32, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711158230,
+      "eventId": "40112599180036811223001512680157245776173187387808546816"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711171194,
+      "message": "{\"fecha\": \"2026-12-31T09:59:31.193944+00:00\", \"evento\": \"peticion\", \"request_id\": \"2b2c0bf9-7c27-441d-995a-a9022f3bf09b\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.317, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711173227,
+      "eventId": "40112599514547989200960859821323339335691930882706767872"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711186112,
+      "message": "{\"fecha\": \"2026-12-31T09:59:46.111853+00:00\", \"evento\": \"peticion\", \"request_id\": \"dfc1c510-b782-4c99-a96f-78e6f7ff2f63\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.325, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711188235,
+      "eventId": "40112599847230506072640695864896294772692001938436521984"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711189435,
+      "message": "INFO:     Started server process [1]",
+      "ingestionTime": 1798711190059,
+      "eventId": "40112599921335882367357956566424922430761223889060823040"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711189508,
+      "message": "INFO:     Waiting for application startup.",
+      "ingestionTime": 1798711190059,
+      "eventId": "40112599922963836766850692055757029864664554278997393409"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711189509,
+      "message": "INFO:     Application startup complete.",
+      "ingestionTime": 1798711190059,
+      "eventId": "40112599922986137512049222678898565582937202640503373826"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711189509,
+      "message": "INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)",
+      "ingestionTime": 1798711190059,
+      "eventId": "40112599922986137512049222678898565582937202640503373827"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711201195,
+      "message": "{\"fecha\": \"2026-12-31T10:00:01.195514+00:00\", \"evento\": \"peticion\", \"request_id\": \"f7277614-b248-4f30-8bf7-bd5307be657f\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.31, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711203237,
+      "eventId": "40112600183592645902078084726815798268768202885203165184"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711203031,
+      "message": "{\"fecha\": \"2026-12-31T10:00:03.030949+00:00\", \"evento\": \"peticion\", \"request_id\": \"c02cac73-d53c-4ae1-9650-440589e3904d\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.822, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711205051,
+      "eventId": "40112600224536814086580308816868713948268647497563045888"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711216113,
+      "message": "{\"fecha\": \"2026-12-31T10:00:16.113121+00:00\", \"evento\": \"peticion\", \"request_id\": \"86cfde42-2e9c-46df-bd00-6887382cb133\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.363, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711218234,
+      "eventId": "40112600516275162773757920770375909429424358850268626944"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711217929,
+      "message": "{\"fecha\": \"2026-12-31T10:00:17.929372+00:00\", \"evento\": \"peticion\", \"request_id\": \"36a759c1-9d1b-464e-9a1a-555e11d5e8de\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.381, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711220046,
+      "eventId": "40112600556773316054289532397595380693120618235243397120"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711222508,
+      "message": "INFO:     Shutting down",
+      "ingestionTime": 1798711223215,
+      "eventId": "40112600658888428318361255766518839418324041604724490240"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711222609,
+      "message": "INFO:     Waiting for application shutdown.",
+      "ingestionTime": 1798711223215,
+      "eventId": "40112600661140803583412848703813946963861526116828512257"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711222609,
+      "message": "INFO:     Application shutdown complete.",
+      "ingestionTime": 1798711223215,
+      "eventId": "40112600661140803583412848703813946963861526116828512258"
+    },
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798711222609,
+      "message": "INFO:     Finished server process [1]",
+      "ingestionTime": 1798711223215,
+      "eventId": "40112600661140803583412848703813946963861526116828512259"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711233009,
+      "message": "{\"fecha\": \"2026-12-31T10:00:33.009356+00:00\", \"evento\": \"peticion\", \"request_id\": \"66fb9499-78cf-43e1-b5d9-3cd54eed449e\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.33, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711235044,
+      "eventId": "40112600893068553648131329390085878720431769116618588160"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711248009,
+      "message": "{\"fecha\": \"2026-12-31T10:00:48.009680+00:00\", \"evento\": \"peticion\", \"request_id\": \"b71162f1-d9f0-447e-919d-4dfbe4b64c5f\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.329, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711250046,
+      "eventId": "40112601227579731626090676531257968482959759224857821184"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711263010,
+      "message": "{\"fecha\": \"2026-12-31T10:01:03.010410+00:00\", \"evento\": \"peticion\", \"request_id\": \"1f30859f-8f49-4bae-a5f5-8b756dfd2bbf\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.305, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711265048,
+      "eventId": "40112601562113210349248554295571596015691850510292549632"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711275580,
+      "message": "{\"fecha\": \"2026-12-31T10:01:15.580476+00:00\", \"evento\": \"peticion\", \"request_id\": \"e7eacfd6-2455-4aba-830b-3c9b3dbdd7ca\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.317, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711280045,
+      "eventId": "40112601842433577494778487202805577810719246145568112640"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711275789,
+      "message": "{\"fecha\": \"2026-12-31T10:01:15.789787+00:00\", \"evento\": \"peticion\", \"request_id\": \"fbc97d45-bdb8-4434-abca-16829f6a9819\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 0.931, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711280045,
+      "eventId": "40112601847094433241271387439386542929702753700318019585"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711275998,
+      "message": "{\"fecha\": \"2026-12-31T10:01:15.998786+00:00\", \"evento\": \"peticion\", \"request_id\": \"6dd7e60e-1a8a-445a-a261-54728318ca43\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 422, \"duracion_ms\": 0.695, \"codigo_error\": \"entrada_invalida\", \"error_tipo\": null}",
+      "ingestionTime": 1798711280045,
+      "eventId": "40112601851755288987764287675967508048686261255067926530"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711277931,
+      "message": "{\"fecha\": \"2026-12-31T10:01:17.931160+00:00\", \"evento\": \"peticion\", \"request_id\": \"75c04b68-93b7-4e65-890c-73b98f8b875a\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.321, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711280045,
+      "eventId": "40112601894862629456523982208556051469715544046128070659"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711293013,
+      "message": "{\"fecha\": \"2026-12-31T10:01:33.012981+00:00\", \"evento\": \"peticion\", \"request_id\": \"2e34713e-8cdb-4ff7-9ada-fe0203f5074a\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.311, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711295046,
+      "eventId": "40112602231202468540762840447333149720281506262802038784"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711307039,
+      "message": "{\"fecha\": \"2026-12-31T10:01:47.039156+00:00\", \"evento\": \"peticion\", \"request_id\": \"5b84e9f0-5d6b-48f9-8aa3-2e5931b0cc92\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 200, \"duracion_ms\": 0.595, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711310046,
+      "eventId": "40112602543992720695353360648646528525036858956030476288"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711307933,
+      "message": "{\"fecha\": \"2026-12-31T10:01:47.933126+00:00\", \"evento\": \"peticion\", \"request_id\": \"b7d6a224-d699-40a0-8425-2963ff69c4ff\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.312, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711310046,
+      "eventId": "40112602563929586902839737737179460660784494142376968193"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711323011,
+      "message": "{\"fecha\": \"2026-12-31T10:02:03.011742+00:00\", \"evento\": \"peticion\", \"request_id\": \"f3e1a733-c535-4624-8d7d-f388aa0fbb7e\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.311, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711325042,
+      "eventId": "40112602900180223006284473483384585845978614483774668800"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711337932,
+      "message": "{\"fecha\": \"2026-12-31T10:02:17.932493+00:00\", \"evento\": \"peticion\", \"request_id\": \"9ed6b48e-a5f2-4636-ac72-9d312bdbfdd2\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.308, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711340047,
+      "eventId": "40112603232929642113559901396378447488203452811163271168"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711352923,
+      "message": "{\"fecha\": \"2026-12-31T10:02:32.923760+00:00\", \"evento\": \"peticion\", \"request_id\": \"1b2c8606-57b3-4add-b8a4-01c69bcd13a5\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.318, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711355042,
+      "eventId": "40112603567240113384732472929268246043521270747967062016"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711368009,
+      "message": "{\"fecha\": \"2026-12-31T10:02:48.009431+00:00\", \"evento\": \"peticion\", \"request_id\": \"98a6004f-5004-4b3e-af5f-c7d07f59ad28\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.321, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711370042,
+      "eventId": "40112603903669155449765453660610210004729431475374325760"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711382933,
+      "message": "{\"fecha\": \"2026-12-31T10:03:02.933106+00:00\", \"evento\": \"peticion\", \"request_id\": \"eb00bc43-4f95-4574-95c1-a71c092766ea\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.307, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711385053,
+      "eventId": "40112604236485476792636473443036268519467740175676080128"
+    },
+    {
+      "logStreamName": "ecs/api/331ea495aa9c48dcaad78a0678c1bc18",
+      "timestamp": 1798711398009,
+      "message": "{\"fecha\": \"2026-12-31T10:03:18.009352+00:00\", \"evento\": \"peticion\", \"request_id\": \"69e93ebd-8f2b-4dbe-86ea-52b4131f94ee\", \"version\": \"b1150578e184122282250f996cb8f66ce1779b8a\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"GET\", \"ruta\": \"/health\", \"estado\": 200, \"duracion_ms\": 0.323, \"codigo_error\": null, \"error_tipo\": null}",
+      "ingestionTime": 1798711400039,
+      "eventId": "40112604572691511405684147942945859358744254045096050688"
+    }
+  ]
+}

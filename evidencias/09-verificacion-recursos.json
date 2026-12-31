@@ -1,0 +1,26 @@
+{
+  "fecha_utc": "2026-12-31T10:05:03.724406+00:00",
+  "cuenta": "398915901237",
+  "region": "eu-north-1",
+  "comprobaciones": {
+    "cluster_sin_actividad": true,
+    "sin_tareas": true,
+    "servicio_sin_actividad": true,
+    "ecr_eliminado": true,
+    "sg_eliminado": true,
+    "rol_github_eliminado": true,
+    "rol_ejecucion_eliminado": true,
+    "oidc_propio_eliminado": true,
+    "logs_eliminados": true,
+    "dashboard_eliminado": true,
+    "alarma_eliminada": true,
+    "sin_revisiones_activas": true
+  },
+  "limpieza_verificada": true,
+  "conservado": [
+    "VPC y subredes por defecto",
+    "AWSServiceRoleForECS administrado por AWS",
+    "revisiones de tarea INACTIVE sin ejecución",
+    "evidencias locales y repositorio GitHub"
+  ]
+}

@@ -1,4 +1,4 @@
-# Evidencias del primer paso
+# Evidencias de la práctica S18
 
 | Archivo | Qué acredita |
 |---|---|
@@ -11,11 +11,29 @@
 | `02-smoke-http.json` | Respuestas de Uvicorn por HTTP local: salud, clasificación y rechazo |
 | `02-logs-http.jsonl` | Registros JSON correlacionados con esas tres peticiones |
 
-Los tests ejecutan la API en memoria con un proveedor simulado o con la demo.
-El smoke arranca un servidor real en loopback con el proveedor de demo y lo
-detiene al terminar. Su dirección y puerto son temporales y ya no están activos.
-Los fallos de proveedor y timeout se comprueban mediante excepciones simuladas.
+Los archivos 01 y 02 corresponden al primer corte local de 38 casos. Se conservan
+como evidencia histórica; la suite final y la CI posterior incluyen 49 casos.
+No se han realizado inferencias de pago: CI y staging utilizan proveedores
+simulados o la demo, y el adaptador Bedrock se prueba con respuestas del SDK simuladas.
 
-No se han realizado inferencias con un modelo de IA real ni desplegado recursos
-en AWS. Estas evidencias tampoco acreditan una ejecución en GitHub Actions,
-construcción Docker, despliegue remoto o rollback.
+| Prefijo o carpeta | Evidencia posterior |
+|---|---|
+| `03-*` | Referencias oficiales fijadas, validación de workflows y smoke reutilizable |
+| `04-*` | Defecto local y PR #1 real con Tests y CI obligatoria fallidos y merge bloqueado |
+| `05-*` | Reglas de main, environment, identidad OIDC observada, roles y manifiesto AWS |
+| `06-*` | Publicaciones y despliegues correctos de las versiones A y B |
+| `07-*` | Inyección del fallo, vigilancia en rojo, correlación y corrección de paginación |
+| `08-*` | Secuencia completa, rollback, vigilancia recuperada, logs, métricas y panel CloudWatch |
+| `09-*` | Eliminación de recursos y verificación independiente posterior |
+| `10-*` | Verificación local final de tests, análisis, formato y dependencias |
+| `ejecuciones/<run_id>/` | Artefactos descargados de las ejecuciones reales de GitHub Actions |
+| `versiones/A/` y `versiones/B/` | Manifiestos de las releases con commit y digest |
+
+La primera vigilancia detectó el 502 pero su lector no recorrió las páginas
+vacías de CloudWatch. Su informe original se conserva intacto. La correlación
+posterior y la nueva ejecución con paginación acreditan el log; el rollback y
+la vigilancia en verde utilizan el lector corregido.
+
+Los endpoints e identificadores documentan un laboratorio ya retirado. Las
+políticas no contienen credenciales. Para repetirlo, conserva antes estas
+evidencias históricas y prepara un manifiesto de recursos nuevo.

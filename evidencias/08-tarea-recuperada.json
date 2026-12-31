@@ -1,0 +1,200 @@
+{
+  "tareas": [
+    {
+      "attachments": [
+        {
+          "id": "89105663-a303-40e1-92d0-7dd9a60431ec",
+          "type": "ElasticNetworkInterface",
+          "status": "ATTACHED",
+          "details": [
+            {
+              "name": "subnetId",
+              "value": "subnet-0faa942a6116a7f02"
+            },
+            {
+              "name": "networkInterfaceId",
+              "value": "eni-066fcb6c9d4fb3373"
+            },
+            {
+              "name": "macAddress",
+              "value": "06:ff:f9:fa:86:13"
+            },
+            {
+              "name": "privateDnsName",
+              "value": "ip-172-31-17-92.eu-north-1.compute.internal"
+            },
+            {
+              "name": "privateIPv4Address",
+              "value": "172.31.17.92"
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "ecs.cpu-architecture",
+          "value": "x86_64"
+        }
+      ],
+      "availabilityZone": "eu-north-1a",
+      "clusterArn": "arn:aws:ecs:eu-north-1:398915901237:cluster/s18-api",
+      "connectivity": "CONNECTED",
+      "connectivityAt": "2026-12-31 10:59:34.980000+01:00",
+      "containers": [
+        {
+          "containerArn": "arn:aws:ecs:eu-north-1:398915901237:container/s18-api/331ea495aa9c48dcaad78a0678c1bc18/fe62bdae-11f6-447d-8a76-faaeab8956aa",
+          "taskArn": "arn:aws:ecs:eu-north-1:398915901237:task/s18-api/331ea495aa9c48dcaad78a0678c1bc18",
+          "name": "api",
+          "image": "398915901237.dkr.ecr.eu-north-1.amazonaws.com/s18-api@sha256:c3a8961f2b06c5619be6cc7dc993c7e363f64cfc24f8f163158781aa61acc2d6",
+          "imageDigest": "sha256:c3a8961f2b06c5619be6cc7dc993c7e363f64cfc24f8f163158781aa61acc2d6",
+          "runtimeId": "331ea495aa9c48dcaad78a0678c1bc18-0946514567",
+          "lastStatus": "RUNNING",
+          "networkBindings": [],
+          "networkInterfaces": [
+            {
+              "attachmentId": "89105663-a303-40e1-92d0-7dd9a60431ec",
+              "privateIpv4Address": "172.31.17.92"
+            }
+          ],
+          "healthStatus": "HEALTHY",
+          "cpu": "0"
+        }
+      ],
+      "cpu": "256",
+      "createdAt": "2026-12-31 10:59:31.474000+01:00",
+      "desiredStatus": "RUNNING",
+      "enableExecuteCommand": false,
+      "group": "service:s18-api",
+      "healthStatus": "HEALTHY",
+      "lastStatus": "RUNNING",
+      "launchType": "FARGATE",
+      "memory": "512",
+      "overrides": {
+        "containerOverrides": [
+          {
+            "name": "api"
+          }
+        ],
+        "inferenceAcceleratorOverrides": []
+      },
+      "platformVersion": "1.4.0",
+      "platformFamily": "Linux",
+      "pullStartedAt": "2026-12-31 10:59:41.128000+01:00",
+      "pullStoppedAt": "2026-12-31 10:59:44.779000+01:00",
+      "startedAt": "2026-12-31 10:59:45.176000+01:00",
+      "startedBy": "ecs-svc/7369299458823465124",
+      "tags": [],
+      "taskArn": "arn:aws:ecs:eu-north-1:398915901237:task/s18-api/331ea495aa9c48dcaad78a0678c1bc18",
+      "taskDefinitionArn": "arn:aws:ecs:eu-north-1:398915901237:task-definition/s18-api:6",
+      "version": 3,
+      "ephemeralStorage": {
+        "sizeInGiB": 20
+      },
+      "fargateEphemeralStorage": {
+        "sizeInGiB": 20
+      }
+    }
+  ],
+  "imagenes_ecr": [
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:2287c6de1577434cac1b208b2f3709c0d051afe5eb77fc835e5b06d6491e6a15",
+      "imageSizeInBytes": 74845499,
+      "imagePushedAt": "2026-12-31 10:40:38.505000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.manifest.v1+json",
+      "artifactMediaType": "application/vnd.oci.image.config.v1+json",
+      "lastRecordedPullTime": "2026-12-31 10:42:34.376000+01:00",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:07fd22ace0ec03afd95792ef5bff57e4dc74012ead998d9b61832b9602daf597",
+      "imageSizeInBytes": 74844895,
+      "imagePushedAt": "2026-12-31 10:43:58.842000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.manifest.v1+json",
+      "artifactMediaType": "application/vnd.oci.image.config.v1+json",
+      "lastRecordedPullTime": "2026-12-31 10:45:58.811000+01:00",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:1eddd7550ea9b4b03729f5fba780cad7db17ecd5f7270c222016ff6a7081382d",
+      "imageSizeInBytes": 74844813,
+      "imagePushedAt": "2026-12-31 10:58:36.437000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.manifest.v1+json",
+      "artifactMediaType": "application/vnd.oci.image.config.v1+json",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:c60a3879551644d3e88a81381a0ad7a5aa717dcbcf817322c7395e08f73cd811",
+      "imageSizeInBytes": 1466,
+      "imagePushedAt": "2026-12-31 10:40:38.511000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.manifest.v1+json",
+      "artifactMediaType": "application/vnd.oci.image.config.v1+json",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:7ebf57a1088c0523f231eb9dbe5592894d3f4d4ff6463671dcc0fa16739d7b3c",
+      "imageSizeInBytes": 1467,
+      "imagePushedAt": "2026-12-31 10:58:36.457000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.manifest.v1+json",
+      "artifactMediaType": "application/vnd.oci.image.config.v1+json",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:0443a5cf1f31ef370ce3d1a39b03e5481daf155df6023520ceb7d1b6035de7d5",
+      "imageSizeInBytes": 1467,
+      "imagePushedAt": "2026-12-31 10:43:59.069000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.manifest.v1+json",
+      "artifactMediaType": "application/vnd.oci.image.config.v1+json",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346",
+      "imageTags": [
+        "sha-30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6"
+      ],
+      "imageSizeInBytes": 74844895,
+      "imagePushedAt": "2026-12-31 10:43:59.501000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.index.v1+json",
+      "lastRecordedPullTime": "2026-12-31 10:45:58.705000+01:00",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:c3a8961f2b06c5619be6cc7dc993c7e363f64cfc24f8f163158781aa61acc2d6",
+      "imageTags": [
+        "sha-b1150578e184122282250f996cb8f66ce1779b8a"
+      ],
+      "imageSizeInBytes": 74845499,
+      "imagePushedAt": "2026-12-31 10:40:38.894000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.index.v1+json",
+      "lastRecordedPullTime": "2026-12-31 10:42:34.326000+01:00",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "398915901237",
+      "repositoryName": "s18-api",
+      "imageDigest": "sha256:9857acf262e0750c8a4410d0e701b06aa6e2c7550ae5d931a2d0675a5084a0f6",
+      "imageTags": [
+        "sha-6b0f914668bd3d683123843cb3737bd45663268b"
+      ],
+      "imageSizeInBytes": 74844813,
+      "imagePushedAt": "2026-12-31 10:58:36.944000+01:00",
+      "imageManifestMediaType": "application/vnd.oci.image.index.v1+json",
+      "imageStatus": "ACTIVE"
+    }
+  ]
+}

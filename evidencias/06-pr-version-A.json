@@ -1,0 +1,52 @@
+{
+  "headRefOid": "699b58f1bb55c053aa9922cfd87a0c5930e5731d",
+  "mergeCommit": {
+    "oid": "b1150578e184122282250f996cb8f66ce1779b8a"
+  },
+  "mergedAt": "2026-12-31T09:39:34Z",
+  "number": 2,
+  "state": "MERGED",
+  "statusCheckRollup": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-31T09:38:57Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941177207/job/163907511628",
+      "name": "Calidad",
+      "startedAt": "2026-12-31T09:38:44Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-31T09:39:00Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941177207/job/163907511364",
+      "name": "Tests",
+      "startedAt": "2026-12-31T09:38:43Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-31T09:39:19Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941177207/job/163907511613",
+      "name": "Imagen Docker",
+      "startedAt": "2026-12-31T09:38:51Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-31T09:39:29Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941177207/job/163907833736",
+      "name": "CI obligatoria",
+      "startedAt": "2026-12-31T09:39:25Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    }
+  ],
+  "url": "https://github.com/thePlAtaZ/sesion18-cicd/pull/2"
+}

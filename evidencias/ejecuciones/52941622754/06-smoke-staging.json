@@ -1,0 +1,49 @@
+{
+  "fecha_utc": "2026-12-31T09:44:38.873520+00:00",
+  "version_esperada": "b1150578e184122282250f996cb8f66ce1779b8a",
+  "peticiones": [
+    {
+      "metodo": "GET",
+      "estado": 200,
+      "duracion_cliente_ms": 307.318,
+      "request_id": "50a9ff24-a464-4ed9-9367-e695fa60e903",
+      "respuesta": {
+        "estado": "ok",
+        "version": "b1150578e184122282250f996cb8f66ce1779b8a",
+        "entorno": "staging",
+        "modo": "demo"
+      }
+    },
+    {
+      "metodo": "POST",
+      "estado": 200,
+      "duracion_cliente_ms": 297.163,
+      "request_id": "7a684c64-aac4-4bdc-9942-3758e1224ff8",
+      "respuesta": {
+        "version": "b1150578e184122282250f996cb8f66ce1779b8a",
+        "request_id": "7a684c64-aac4-4bdc-9942-3758e1224ff8",
+        "modo": "demo",
+        "resultado": {
+          "categoria": "acceso",
+          "prioridad": "media",
+          "respuesta": "Demo local: revisa la incidencia con el equipo de soporte."
+        }
+      }
+    },
+    {
+      "metodo": "POST",
+      "estado": 422,
+      "duracion_cliente_ms": 296.447,
+      "request_id": "b92d9ce8-fb88-4cce-95ea-ec50b4aa8776",
+      "respuesta": {
+        "version": "b1150578e184122282250f996cb8f66ce1779b8a",
+        "request_id": "b92d9ce8-fb88-4cce-95ea-ec50b4aa8776",
+        "error": {
+          "codigo": "entrada_invalida",
+          "mensaje": "Envía JSON con un único campo texto de 1 a 1000 caracteres."
+        }
+      }
+    }
+  ],
+  "resultado": "correcto"
+}

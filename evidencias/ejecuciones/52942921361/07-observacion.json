@@ -1,0 +1,16 @@
+{
+  "fecha_utc": "2026-12-31T09:52:57.079795+00:00",
+  "estado_http": 502,
+  "respuesta": {
+    "version": "30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6",
+    "request_id": "ff6ce74f-3c3b-4b66-89b1-30b617d7de8b",
+    "error": {
+      "codigo": "fallo_proveedor",
+      "mensaje": "No se pudo consultar al proveedor."
+    }
+  },
+  "version": "30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6",
+  "request_id": "ff6ce74f-3c3b-4b66-89b1-30b617d7de8b",
+  "digest": "sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346",
+  "logs_cloudwatch": []
+}

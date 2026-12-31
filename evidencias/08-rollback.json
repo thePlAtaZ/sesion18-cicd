@@ -1,0 +1,118 @@
+{
+  "conclusion": "success",
+  "createdAt": "2026-12-31T09:58:54Z",
+  "databaseId": 52943961105,
+  "event": "workflow_dispatch",
+  "headSha": "6b0f914668bd3d683123843cb3737bd45663268b",
+  "jobs": [
+    {
+      "completedAt": "2026-12-31T10:01:18Z",
+      "conclusion": "success",
+      "databaseId": 163916846556,
+      "name": "staging",
+      "startedAt": "2026-12-31T09:59:04Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-31T09:59:06Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-31T09:59:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:59:06Z",
+          "conclusion": "success",
+          "name": "Obtener el código de main",
+          "number": 2,
+          "startedAt": "2026-12-31T09:59:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:59:08Z",
+          "conclusion": "success",
+          "name": "Verificar que la versión tiene una entrega correcta",
+          "number": 3,
+          "startedAt": "2026-12-31T09:59:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:59:08Z",
+          "conclusion": "success",
+          "name": "Preparar Python",
+          "number": 4,
+          "startedAt": "2026-12-31T09:59:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:59:13Z",
+          "conclusion": "success",
+          "name": "Instalar herramientas de operación",
+          "number": 5,
+          "startedAt": "2026-12-31T09:59:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:59:14Z",
+          "conclusion": "success",
+          "name": "Obtener credenciales temporales de AWS",
+          "number": 6,
+          "startedAt": "2026-12-31T09:59:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T10:01:16Z",
+          "conclusion": "success",
+          "name": "Desplegar por digest y comprobar la API",
+          "number": 7,
+          "startedAt": "2026-12-31T09:59:14Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T10:01:16Z",
+          "conclusion": "success",
+          "name": "Conservar evidencias del entorno",
+          "number": 8,
+          "startedAt": "2026-12-31T10:01:16Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T10:01:16Z",
+          "conclusion": "success",
+          "name": "Post Obtener credenciales temporales de AWS",
+          "number": 14,
+          "startedAt": "2026-12-31T10:01:16Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T10:01:17Z",
+          "conclusion": "success",
+          "name": "Post Preparar Python",
+          "number": 15,
+          "startedAt": "2026-12-31T10:01:16Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T10:01:17Z",
+          "conclusion": "success",
+          "name": "Post Obtener el código de main",
+          "number": 16,
+          "startedAt": "2026-12-31T10:01:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T10:01:17Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "startedAt": "2026-12-31T10:01:17Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52943961105/job/163916846556"
+    }
+  ],
+  "updatedAt": "2026-12-31T10:01:19Z",
+  "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52943961105"
+}

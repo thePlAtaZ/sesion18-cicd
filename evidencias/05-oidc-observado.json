@@ -1,0 +1,9 @@
+{
+  "fecha_utc": "2026-12-31T09:37:40.145749+00:00",
+  "sub": "repo:thePlAtaZ@313003521/sesion18-cicd@1519276672:environment:staging",
+  "aud": "sts.amazonaws.com",
+  "repository_id": "1519276672",
+  "run_id": 52940590787,
+  "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52940590787",
+  "fuente": "Claims observados en el log del workflow oidc.yml. No se conserva el token."
+}

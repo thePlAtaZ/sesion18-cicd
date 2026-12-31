@@ -1,0 +1,22 @@
+{
+  "fecha_utc": "2026-12-31T09:58:34.631259+00:00",
+  "estado_http": 502,
+  "respuesta": {
+    "version": "30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6",
+    "request_id": "6b3b26ee-b5c1-46cf-8fb9-2155550e0b15",
+    "error": {
+      "codigo": "fallo_proveedor",
+      "mensaje": "No se pudo consultar al proveedor."
+    }
+  },
+  "version": "30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6",
+  "request_id": "6b3b26ee-b5c1-46cf-8fb9-2155550e0b15",
+  "digest": "sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346",
+  "logs_cloudwatch": [
+    {
+      "timestamp": 1798711108544,
+      "message": "{\"fecha\": \"2026-12-31T09:58:28.544395+00:00\", \"evento\": \"peticion\", \"request_id\": \"6b3b26ee-b5c1-46cf-8fb9-2155550e0b15\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 502, \"duracion_ms\": 0.544, \"codigo_error\": \"fallo_proveedor\", \"error_tipo\": null}",
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c"
+    }
+  ]
+}

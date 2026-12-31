@@ -1,0 +1,25 @@
+{
+  "cuenta": "398915901237",
+  "region": "eu-north-1",
+  "nombre": "s18-api",
+  "cluster": "s18-api",
+  "servicio": "s18-api",
+  "familia": "s18-api",
+  "grupo_logs": "/s18/clasificador",
+  "creado_utc": "2026-12-31T09:35:40.097330+00:00",
+  "oidc_sub": "repo:thePlAtaZ@313003521/sesion18-cicd@1519276672:environment:staging",
+  "subredes": [
+    "subnet-0faa942a6116a7f02",
+    "subnet-07c6de7c699c03a10"
+  ],
+  "repositorio": "398915901237.dkr.ecr.eu-north-1.amazonaws.com/s18-api",
+  "repositorio_arn": "arn:aws:ecr:eu-north-1:398915901237:repository/s18-api",
+  "security_group": "sg-03d8124d56e307ec4",
+  "oidc_creado": true,
+  "oidc_provider": "arn:aws:iam::398915901237:oidc-provider/token.actions.githubusercontent.com",
+  "rol_ejecucion": "arn:aws:iam::398915901237:role/s18-ejecucion",
+  "cluster_arn": "arn:aws:ecs:eu-north-1:398915901237:cluster/s18-api",
+  "rol_github": "arn:aws:iam::398915901237:role/s18-github",
+  "estado": "retirado",
+  "retirado_utc": "2026-12-31T10:04:56.151517+00:00"
+}
