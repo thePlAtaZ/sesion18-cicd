@@ -22,7 +22,14 @@ def main() -> None:
         raise RuntimeError("La copia debe quedar dentro de tmp/.")
     originales = [
         ROOT / nombre
-        for nombre in ("app.py", "config.py", "modelos.py", "proveedor.py", "pyproject.toml")
+        for nombre in (
+            "app.py",
+            "config.py",
+            "modelos.py",
+            "proveedor.py",
+            "pyproject.toml",
+            "aws/laboratorio.py",
+        )
     ]
     originales.extend(sorted((ROOT / "tests").glob("*.py")))
     huellas = {
