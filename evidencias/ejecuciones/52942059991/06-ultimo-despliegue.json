@@ -1,0 +1,13 @@
+{
+  "fecha_utc": "2026-12-31T09:47:54.642252+00:00",
+  "commit": "30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6",
+  "digest": "sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346",
+  "operacion": "desplegar",
+  "imagen": "398915901237.dkr.ecr.eu-north-1.amazonaws.com/s18-api@sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346",
+  "task_definition": "arn:aws:ecs:eu-north-1:398915901237:task-definition/s18-api:4",
+  "revision_anterior": "arn:aws:ecs:eu-north-1:398915901237:task-definition/s18-api:3",
+  "url_temporal": "http://13.60.168.56:8000",
+  "fallo_inyectado": false,
+  "tarea": "arn:aws:ecs:eu-north-1:398915901237:task/s18-api/a8aa12abbd83419da307795bca529693",
+  "digest_ejecutado": "sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346"
+}

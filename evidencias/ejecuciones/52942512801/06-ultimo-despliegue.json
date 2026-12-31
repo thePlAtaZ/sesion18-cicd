@@ -1,0 +1,13 @@
+{
+  "fecha_utc": "2026-12-31T09:50:48.374862+00:00",
+  "commit": "30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6",
+  "digest": "sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346",
+  "operacion": "fallo",
+  "imagen": "398915901237.dkr.ecr.eu-north-1.amazonaws.com/s18-api@sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346",
+  "task_definition": "arn:aws:ecs:eu-north-1:398915901237:task-definition/s18-api:5",
+  "revision_anterior": "arn:aws:ecs:eu-north-1:398915901237:task-definition/s18-api:4",
+  "url_temporal": "http://13.60.231.204:8000",
+  "fallo_inyectado": true,
+  "tarea": "arn:aws:ecs:eu-north-1:398915901237:task/s18-api/e91ce3053a1f4cee862bd57654b09d7c",
+  "digest_ejecutado": "sha256:eb80832aab7f22a91b6af659cc7c300264797aeff5ee32fbc121759c3af9e346"
+}

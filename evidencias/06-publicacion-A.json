@@ -1,0 +1,418 @@
+{
+  "conclusion": "success",
+  "createdAt": "2026-12-31T09:39:36Z",
+  "databaseId": 52941309630,
+  "event": "push",
+  "headSha": "b1150578e184122282250f996cb8f66ce1779b8a",
+  "jobs": [
+    {
+      "completedAt": "2026-12-31T09:40:06Z",
+      "conclusion": "success",
+      "databaseId": 163907966147,
+      "name": "comprobaciones / Calidad",
+      "startedAt": "2026-12-31T09:39:48Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-31T09:39:51Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-31T09:39:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:52Z",
+          "conclusion": "success",
+          "name": "Obtener el código",
+          "number": 2,
+          "startedAt": "2026-12-31T09:39:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:52Z",
+          "conclusion": "success",
+          "name": "Preparar Python",
+          "number": 3,
+          "startedAt": "2026-12-31T09:39:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:02Z",
+          "conclusion": "success",
+          "name": "Instalar versiones bloqueadas",
+          "number": 4,
+          "startedAt": "2026-12-31T09:39:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:02Z",
+          "conclusion": "success",
+          "name": "Comprobar dependencias",
+          "number": 5,
+          "startedAt": "2026-12-31T09:40:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:02Z",
+          "conclusion": "success",
+          "name": "Analizar código",
+          "number": 6,
+          "startedAt": "2026-12-31T09:40:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:02Z",
+          "conclusion": "success",
+          "name": "Comprobar formato",
+          "number": 7,
+          "startedAt": "2026-12-31T09:40:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:02Z",
+          "conclusion": "success",
+          "name": "Post Preparar Python",
+          "number": 13,
+          "startedAt": "2026-12-31T09:40:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:02Z",
+          "conclusion": "success",
+          "name": "Post Obtener el código",
+          "number": 14,
+          "startedAt": "2026-12-31T09:40:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:03Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "startedAt": "2026-12-31T09:40:02Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941309630/job/163907966147"
+    },
+    {
+      "completedAt": "2026-12-31T09:40:08Z",
+      "conclusion": "success",
+      "databaseId": 163907966507,
+      "name": "comprobaciones / Imagen Docker",
+      "startedAt": "2026-12-31T09:39:42Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-31T09:39:44Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-31T09:39:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:44Z",
+          "conclusion": "success",
+          "name": "Obtener el código",
+          "number": 2,
+          "startedAt": "2026-12-31T09:39:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:44Z",
+          "conclusion": "success",
+          "name": "Preparar Python para el smoke",
+          "number": 3,
+          "startedAt": "2026-12-31T09:39:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:01Z",
+          "conclusion": "success",
+          "name": "Construir la imagen de este commit",
+          "number": 4,
+          "startedAt": "2026-12-31T09:39:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:01Z",
+          "conclusion": "success",
+          "name": "Arrancar la imagen sin credenciales",
+          "number": 5,
+          "startedAt": "2026-12-31T09:40:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:02Z",
+          "conclusion": "success",
+          "name": "Comprobar salud, versión y clasificación por HTTP",
+          "number": 6,
+          "startedAt": "2026-12-31T09:40:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:04Z",
+          "conclusion": "success",
+          "name": "Conservar la imagen validada para su publicación",
+          "number": 7,
+          "startedAt": "2026-12-31T09:40:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:04Z",
+          "conclusion": "success",
+          "name": "Guardar logs y detener el contenedor",
+          "number": 8,
+          "startedAt": "2026-12-31T09:40:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:07Z",
+          "conclusion": "success",
+          "name": "Guardar evidencias de la imagen",
+          "number": 9,
+          "startedAt": "2026-12-31T09:40:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:07Z",
+          "conclusion": "success",
+          "name": "Post Preparar Python para el smoke",
+          "number": 17,
+          "startedAt": "2026-12-31T09:40:07Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:07Z",
+          "conclusion": "success",
+          "name": "Post Obtener el código",
+          "number": 18,
+          "startedAt": "2026-12-31T09:40:07Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:07Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 19,
+          "startedAt": "2026-12-31T09:40:07Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941309630/job/163907966507"
+    },
+    {
+      "completedAt": "2026-12-31T09:39:55Z",
+      "conclusion": "success",
+      "databaseId": 163907966637,
+      "name": "comprobaciones / Tests",
+      "startedAt": "2026-12-31T09:39:42Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-31T09:39:43Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-31T09:39:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:44Z",
+          "conclusion": "success",
+          "name": "Obtener el código",
+          "number": 2,
+          "startedAt": "2026-12-31T09:39:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:44Z",
+          "conclusion": "success",
+          "name": "Preparar Python",
+          "number": 3,
+          "startedAt": "2026-12-31T09:39:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:51Z",
+          "conclusion": "success",
+          "name": "Instalar versiones bloqueadas",
+          "number": 4,
+          "startedAt": "2026-12-31T09:39:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:52Z",
+          "conclusion": "success",
+          "name": "Ejecutar tests sin proveedor de pago",
+          "number": 5,
+          "startedAt": "2026-12-31T09:39:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:53Z",
+          "conclusion": "success",
+          "name": "Guardar el informe de tests",
+          "number": 6,
+          "startedAt": "2026-12-31T09:39:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:53Z",
+          "conclusion": "success",
+          "name": "Post Preparar Python",
+          "number": 11,
+          "startedAt": "2026-12-31T09:39:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:53Z",
+          "conclusion": "success",
+          "name": "Post Obtener el código",
+          "number": 12,
+          "startedAt": "2026-12-31T09:39:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:39:53Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 13,
+          "startedAt": "2026-12-31T09:39:53Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941309630/job/163907966637"
+    },
+    {
+      "completedAt": "2026-12-31T09:40:14Z",
+      "conclusion": "success",
+      "databaseId": 163908207670,
+      "name": "comprobaciones / CI obligatoria",
+      "startedAt": "2026-12-31T09:40:11Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-31T09:40:12Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-31T09:40:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:12Z",
+          "conclusion": "success",
+          "name": "Exigir que todas las comprobaciones hayan pasado",
+          "number": 2,
+          "startedAt": "2026-12-31T09:40:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:12Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 3,
+          "startedAt": "2026-12-31T09:40:12Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941309630/job/163908207670"
+    },
+    {
+      "completedAt": "2026-12-31T09:40:46Z",
+      "conclusion": "success",
+      "databaseId": 163908254396,
+      "name": "publicar",
+      "startedAt": "2026-12-31T09:40:23Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-31T09:40:24Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-31T09:40:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:25Z",
+          "conclusion": "success",
+          "name": "Obtener el código",
+          "number": 2,
+          "startedAt": "2026-12-31T09:40:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:27Z",
+          "conclusion": "success",
+          "name": "Recuperar la imagen que pasó las comprobaciones",
+          "number": 3,
+          "startedAt": "2026-12-31T09:40:25Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:28Z",
+          "conclusion": "success",
+          "name": "Credenciales temporales de AWS mediante OIDC",
+          "number": 4,
+          "startedAt": "2026-12-31T09:40:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:40Z",
+          "conclusion": "success",
+          "name": "Publicar el mismo artefacto en ECR",
+          "number": 5,
+          "startedAt": "2026-12-31T09:40:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:44Z",
+          "conclusion": "success",
+          "name": "Conservar el digest en una release",
+          "number": 6,
+          "startedAt": "2026-12-31T09:40:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:44Z",
+          "conclusion": "success",
+          "name": "Guardar el manifiesto de entrega",
+          "number": 7,
+          "startedAt": "2026-12-31T09:40:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:44Z",
+          "conclusion": "success",
+          "name": "Post Credenciales temporales de AWS mediante OIDC",
+          "number": 13,
+          "startedAt": "2026-12-31T09:40:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:45Z",
+          "conclusion": "success",
+          "name": "Post Obtener el código",
+          "number": 14,
+          "startedAt": "2026-12-31T09:40:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-31T09:40:45Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 15,
+          "startedAt": "2026-12-31T09:40:45Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941309630/job/163908254396"
+    }
+  ],
+  "updatedAt": "2026-12-31T09:40:47Z",
+  "url": "https://github.com/thePlAtaZ/sesion18-cicd/actions/runs/52941309630"
+}

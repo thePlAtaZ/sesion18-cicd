@@ -1,0 +1,64 @@
+{
+  "nombre": "s18-api",
+  "body": {
+    "widgets": [
+      {
+        "type": "metric",
+        "x": 0,
+        "y": 0,
+        "width": 8,
+        "height": 6,
+        "properties": {
+          "title": "Peticiones",
+          "region": "eu-north-1",
+          "metrics": [
+            [
+              "S18/API",
+              "Peticiones"
+            ]
+          ],
+          "stat": "Sum",
+          "period": 60
+        }
+      },
+      {
+        "type": "metric",
+        "x": 8,
+        "y": 0,
+        "width": 8,
+        "height": 6,
+        "properties": {
+          "title": "Errores5xx",
+          "region": "eu-north-1",
+          "metrics": [
+            [
+              "S18/API",
+              "Errores5xx"
+            ]
+          ],
+          "stat": "Sum",
+          "period": 60
+        }
+      },
+      {
+        "type": "metric",
+        "x": 16,
+        "y": 0,
+        "width": 8,
+        "height": 6,
+        "properties": {
+          "title": "DuracionMs",
+          "region": "eu-north-1",
+          "metrics": [
+            [
+              "S18/API",
+              "DuracionMs"
+            ]
+          ],
+          "stat": "p95",
+          "period": 60
+        }
+      }
+    ]
+  }
+}

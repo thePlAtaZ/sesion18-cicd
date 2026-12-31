@@ -1,0 +1,15 @@
+{
+  "run_original": 52942921361,
+  "request_id": "ff6ce74f-3c3b-4b66-89b1-30b617d7de8b",
+  "metodo": "FilterLogEvents con paginacion",
+  "observacion_original_conservada": true,
+  "logs_cloudwatch": [
+    {
+      "logStreamName": "ecs/api/e91ce3053a1f4cee862bd57654b09d7c",
+      "timestamp": 1798710708407,
+      "message": "{\"fecha\": \"2026-12-31T09:51:48.407638+00:00\", \"evento\": \"peticion\", \"request_id\": \"ff6ce74f-3c3b-4b66-89b1-30b617d7de8b\", \"version\": \"30d7c1083b1b046995f8bbf7d0a4db8f1ff5cfd6\", \"entorno\": \"staging\", \"modo\": \"demo\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 502, \"duracion_ms\": 0.618, \"codigo_error\": \"fallo_proveedor\", \"error_tipo\": null}",
+      "ingestionTime": 1798710713215,
+      "eventId": "40112589194053021008569367463311988889926294627162128384"
+    }
+  ]
+}

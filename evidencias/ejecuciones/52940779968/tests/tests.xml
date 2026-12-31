@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="47" time="0.428" timestamp="2026-12-31T09:36:22.334681+00:00" hostname="ip-10-0-132-177"><testcase classname="tests.test_api" name="test_health_informa_version_y_no_consulta_al_proveedor" time="0.009" /><testcase classname="tests.test_api" name="test_incidencia_valida_devuelve_la_clasificacion_del_proveedor" time="0.006" /><testcase classname="tests.test_api" name="test_elimina_espacios_exteriores_antes_de_consultar" time="0.006" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[ausente]" time="0.006" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[vacio]" time="0.006" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[espacios]" time="0.005" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[numero]" time="0.005" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[booleano]" time="0.006" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[null]" time="0.005" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[lista]" time="0.005" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[largo]" time="0.005" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[extra]" time="0.005" /><testcase classname="tests.test_api" name="test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[array]" time="0.006" /><testcase classname="tests.test_api" name="test_json_mal_formado_se_rechaza_sin_consultar" time="0.005" /><testcase classname="tests.test_api" name="test_limite_de_mil_caracteres_se_acepta" time="0.005" /><testcase classname="tests.test_api" name="test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo]" time="0.006"><failure message="assert 200 == 502&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code">cliente = &lt;starlette.testclient.TestClient object at 0x7fcadb926c60&gt;
+proveedor = &lt;AsyncMock spec='Proveedor' id='140509244539584'&gt;
+fallo = ErrorProveedor('detalle privado del proveedor'), estado = 502
+codigo = 'fallo_proveedor'
+
+    @pytest.mark.parametrize(
+        ("fallo", "estado", "codigo"),
+        [
+            (ErrorProveedor("detalle privado del proveedor"), 502, "fallo_proveedor"),
+            (TiempoProveedorAgotado("detalle privado del proveedor"), 504, "tiempo_agotado"),
+        ],
+        ids=["fallo", "timeout"],
+    )
+    def test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado(
+        cliente, proveedor, fallo, estado, codigo
+    ):
+        proveedor.clasificar.side_effect = fallo
+    
+        respuesta = cliente.post("/clasificar", json={"texto": "No puedo acceder a mi cuenta."})
+    
+&gt;       assert respuesta.status_code == estado
+E       assert 200 == 502
+E        +  where 200 = &lt;Response [200 OK]&gt;.status_code
+
+tests/test_api.py:119: AssertionError</failure></testcase><testcase classname="tests.test_api" name="test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[timeout]" time="0.006" /><testcase classname="tests.test_api" name="test_salida_invalida_del_proveedor_no_llega_como_exito[categoria]" time="0.005" /><testcase classname="tests.test_api" name="test_salida_invalida_del_proveedor_no_llega_como_exito[prioridad]" time="0.006" /><testcase classname="tests.test_api" name="test_salida_invalida_del_proveedor_no_llega_como_exito[respuesta_vacia]" time="0.005" /><testcase classname="tests.test_api" name="test_salida_invalida_del_proveedor_no_llega_como_exito[campo_ausente]" time="0.005" /><testcase classname="tests.test_api" name="test_salida_invalida_del_proveedor_no_llega_como_exito[extra]" time="0.006" /><testcase classname="tests.test_api" name="test_salida_invalida_del_proveedor_no_llega_como_exito[respuesta_larga]" time="0.027" /><testcase classname="tests.test_api" name="test_error_inesperado_devuelve_500_controlado" time="0.005" /><testcase classname="tests.test_api" name="test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[exito]" time="0.006" /><testcase classname="tests.test_api" name="test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo]" time="0.006"><failure message="assert 200 == 502">cliente = &lt;starlette.testclient.TestClient object at 0x7fcadb931190&gt;
+proveedor = &lt;AsyncMock spec='Proveedor' id='140509244543040'&gt;
+caplog = &lt;_pytest.logging.LogCaptureFixture object at 0x7fcadb9140b0&gt;
+fallo = ErrorProveedor('CLAVE-PRIVADA-FICTICIA'), estado = 502
+codigo = 'fallo_proveedor'
+
+    @pytest.mark.parametrize(
+        ("fallo", "estado", "codigo"),
+        [
+            (None, 200, None),
+            (ErrorProveedor("CLAVE-PRIVADA-FICTICIA"), 502, "fallo_proveedor"),
+            (TiempoProveedorAgotado("CLAVE-PRIVADA-FICTICIA"), 504, "tiempo_agotado"),
+            (RuntimeError("CLAVE-PRIVADA-FICTICIA"), 500, "error_interno"),
+        ],
+        ids=["exito", "fallo", "timeout", "inesperado"],
+    )
+    def test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos(
+        cliente, proveedor, caplog, fallo, estado, codigo
+    ):
+        proveedor.clasificar.side_effect = fallo
+    
+        respuesta = cliente.post(
+            "/clasificar",
+            json={"texto": "TEXTO-PRIVADO-FICTICIO"},
+            headers={"Authorization": "Bearer TOKEN-PRIVADO-FICTICIO"},
+        )
+    
+        registros = [record for record in caplog.records if record.name == "sesion18.api"]
+        assert len(registros) == 1
+        evento = json.loads(registros[0].getMessage())
+        assert evento["request_id"] == respuesta.headers["x-request-id"]
+        assert evento["version"] == "version-pruebas"
+&gt;       assert evento["estado"] == estado
+E       assert 200 == 502
+
+tests/test_api.py:188: AssertionError</failure></testcase><testcase classname="tests.test_api" name="test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[timeout]" time="0.006" /><testcase classname="tests.test_api" name="test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[inesperado]" time="0.005" /><testcase classname="tests.test_api" name="test_validacion_no_reproduce_el_texto_recibido_en_el_error" time="0.005" /><testcase classname="tests.test_bedrock" name="test_adaptador_real_valida_y_devuelve_la_herramienta_del_sdk" time="0.005" /><testcase classname="tests.test_bedrock" name="test_respuesta_incompleta_del_sdk_produce_502[respuesta0]" time="0.006"><failure message="assert 200 == 502&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code">respuesta = {}
+
+    @pytest.mark.parametrize(
+        "respuesta",
+        [
+            {},
+            {"stopReason": "max_tokens"},
+            {"stopReason": "tool_use", "output": {"message": {"content": []}}},
+        ],
+    )
+    def test_respuesta_incompleta_del_sdk_produce_502(respuesta):
+        cliente, _ = cliente_con_respuesta(respuesta)
+        with cliente:
+            salida = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+&gt;       assert salida.status_code == 502
+E       assert 200 == 502
+E        +  where 200 = &lt;Response [200 OK]&gt;.status_code
+
+tests/test_bedrock.py:54: AssertionError</failure></testcase><testcase classname="tests.test_bedrock" name="test_respuesta_incompleta_del_sdk_produce_502[respuesta1]" time="0.005"><failure message="assert 200 == 502&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code">respuesta = {'stopReason': 'max_tokens'}
+
+    @pytest.mark.parametrize(
+        "respuesta",
+        [
+            {},
+            {"stopReason": "max_tokens"},
+            {"stopReason": "tool_use", "output": {"message": {"content": []}}},
+        ],
+    )
+    def test_respuesta_incompleta_del_sdk_produce_502(respuesta):
+        cliente, _ = cliente_con_respuesta(respuesta)
+        with cliente:
+            salida = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+&gt;       assert salida.status_code == 502
+E       assert 200 == 502
+E        +  where 200 = &lt;Response [200 OK]&gt;.status_code
+
+tests/test_bedrock.py:54: AssertionError</failure></testcase><testcase classname="tests.test_bedrock" name="test_respuesta_incompleta_del_sdk_produce_502[respuesta2]" time="0.005"><failure message="assert 200 == 502&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code">respuesta = {'stopReason': 'tool_use', 'output': {'message': {'content': []}}}
+
+    @pytest.mark.parametrize(
+        "respuesta",
+        [
+            {},
+            {"stopReason": "max_tokens"},
+            {"stopReason": "tool_use", "output": {"message": {"content": []}}},
+        ],
+    )
+    def test_respuesta_incompleta_del_sdk_produce_502(respuesta):
+        cliente, _ = cliente_con_respuesta(respuesta)
+        with cliente:
+            salida = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+&gt;       assert salida.status_code == 502
+E       assert 200 == 502
+E        +  where 200 = &lt;Response [200 OK]&gt;.status_code
+
+tests/test_bedrock.py:54: AssertionError</failure></testcase><testcase classname="tests.test_bedrock" name="test_errores_del_sdk_se_traducen_sin_exponer_detalles[fallo0-504]" time="0.005" /><testcase classname="tests.test_bedrock" name="test_errores_del_sdk_se_traducen_sin_exponer_detalles[fallo1-502]" time="0.005"><failure message="assert 200 == 502&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code">fallo = ClientError('An error occurred (ServiceUnavailableException) when calling the Converse operation: detalle privado')
+estado = 502
+
+    @pytest.mark.parametrize(
+        ("fallo", "estado"),
+        [
+            (ReadTimeoutError(endpoint_url="https://bedrock.invalid"), 504),
+            (
+                ClientError(
+                    {"Error": {"Code": "ServiceUnavailableException", "Message": "detalle privado"}},
+                    "Converse",
+                ),
+                502,
+            ),
+        ],
+    )
+    def test_errores_del_sdk_se_traducen_sin_exponer_detalles(fallo, estado):
+        cliente, _ = cliente_con_respuesta(fallo=fallo)
+        with cliente:
+            salida = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+&gt;       assert salida.status_code == estado
+E       assert 200 == 502
+E        +  where 200 = &lt;Response [200 OK]&gt;.status_code
+
+tests/test_bedrock.py:75: AssertionError</failure></testcase><testcase classname="tests.test_config_y_demo" name="test_configuracion_por_defecto_no_necesita_claves" time="0.000" /><testcase classname="tests.test_config_y_demo" name="test_staging_lee_configuracion_externa_y_anuncia_la_version" time="0.006" /><testcase classname="tests.test_config_y_demo" name="test_configuracion_invalida_impide_arrancar[APP_ENV-inventado]" time="0.000" /><testcase classname="tests.test_config_y_demo" name="test_configuracion_invalida_impide_arrancar[APP_VERSION- ]" time="0.000" /><testcase classname="tests.test_config_y_demo" name="test_configuracion_invalida_impide_arrancar[API_MODE-real]" time="0.000" /><testcase classname="tests.test_config_y_demo" name="test_demo_funciona_sin_red_ni_modelo_real[acceso]" time="0.005" /><testcase classname="tests.test_config_y_demo" name="test_demo_funciona_sin_red_ni_modelo_real[facturacion]" time="0.005" /><testcase classname="tests.test_config_y_demo" name="test_demo_funciona_sin_red_ni_modelo_real[tecnica]" time="0.006" /><testcase classname="tests.test_config_y_demo" name="test_demo_funciona_sin_red_ni_modelo_real[otra]" time="0.005" /><testcase classname="tests.test_config_y_demo" name="test_fallo_controlado_en_staging_devuelve_502_sin_resultado" time="0.005"><failure message="assert 200 == 502&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code">def test_fallo_controlado_en_staging_devuelve_502_sin_resultado():
+        cfg = Configuracion(entorno="staging", simular_fallo_proveedor=True)
+        with TestClient(crear_app(cfg)) as cliente:
+            respuesta = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+&gt;       assert respuesta.status_code == 502
+E       assert 200 == 502
+E        +  where 200 = &lt;Response [200 OK]&gt;.status_code
+
+tests/test_config_y_demo.py:82: AssertionError</failure></testcase><testcase classname="tests.test_config_y_demo" name="test_inyeccion_de_fallo_se_rechaza_fuera_de_staging" time="0.000" /><testcase classname="tests.test_config_y_demo" name="test_bandera_de_fallo_exige_un_booleano_explicito" time="0.000" /></testsuite></testsuites>

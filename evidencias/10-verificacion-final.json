@@ -1,10 +1,10 @@
 {
-  "fecha_utc": "2026-12-31T09:17:45.539493+00:00",
+  "fecha_utc": "2026-12-31T10:07:55.870472+00:00",
   "comprobaciones": [
     {
       "comando": "python -m pytest -q --junitxml=evidencias/10-tests-finales.xml",
       "codigo_salida": 0,
-      "salida": "...............................................                          [100%]\n47 passed in 1.04s\n"
+      "salida": ".................................................                        [100%]\n49 passed in 1.77s\n"
     },
     {
       "comando": "python -m ruff check .",
@@ -14,7 +14,7 @@
     {
       "comando": "python -m ruff format --check .",
       "codigo_salida": 0,
-      "salida": "15 files already formatted\n"
+      "salida": "17 files already formatted\n"
     },
     {
       "comando": "python -m pip check",

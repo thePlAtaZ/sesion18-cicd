@@ -16,6 +16,7 @@ from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
+    Image,
     KeepTogether,
     Paragraph,
     Preformatted,
@@ -108,6 +109,22 @@ i = 0
 while i < len(lineas):
     linea = lineas[i]
     if not linea.strip():
+        i += 1
+        continue
+    if linea.startswith("!["):
+        imagen_md = re.fullmatch(r"!\[([^\]]*)\]\(([^)]+)\)", linea)
+        if imagen_md is None:
+            raise ValueError("Referencia de imagen del informe no válida.")
+        ruta = (ROOT / imagen_md[2]).resolve()
+        if not ruta.is_relative_to(ROOT):
+            raise ValueError("La figura debe pertenecer a la entrega.")
+        figura = Image(str(ruta))
+        escala = (A4[0] - 34 * mm) / figura.imageWidth
+        figura.drawWidth = figura.imageWidth * escala
+        figura.drawHeight = figura.imageHeight * escala
+        contenido.append(
+            KeepTogether([figura, Paragraph(inline(imagen_md[1]), styles["InformeBody"])])
+        )
         i += 1
         continue
     if linea.startswith("```"):

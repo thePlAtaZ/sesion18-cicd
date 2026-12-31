@@ -1,0 +1,12 @@
+{
+  "eventos_exportados": 128,
+  "registros_peticion": 100,
+  "errores_5xx_en_logs": 3,
+  "request_ids_5xx": [
+    "3254eccb-277e-417b-a4e1-2211e76d9329",
+    "ff6ce74f-3c3b-4b66-89b1-30b617d7de8b",
+    "6b3b26ee-b5c1-46cf-8fb9-2155550e0b15"
+  ],
+  "grafica_bytes": 32961,
+  "formato_panel": "700x420"
+}

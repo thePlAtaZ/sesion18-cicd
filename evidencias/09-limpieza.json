@@ -1,0 +1,17 @@
+{
+  "fecha_utc": "2026-12-31T10:04:56.151517+00:00",
+  "cluster": "s18-api",
+  "tareas_activas": [],
+  "recursos_retirados": [
+    "servicio ECS",
+    "cluster ECS",
+    "grupo de seguridad propio",
+    "ECR e imágenes",
+    "logs",
+    "dashboard",
+    "alarma",
+    "roles dedicados",
+    "OIDC propio"
+  ],
+  "vpc_por_defecto_conservada": true
+}

@@ -1,0 +1,178 @@
+{
+  "inicio": "2026-12-31 09:35:40.097330+00:00",
+  "fin": "2026-12-31 10:03:21.505302+00:00",
+  "series": [
+    {
+      "Id": "peticiones",
+      "Label": "Peticiones",
+      "Timestamps": [
+        "2026-12-31 10:43:00+01:00",
+        "2026-12-31 10:44:00+01:00",
+        "2026-12-31 10:45:00+01:00",
+        "2026-12-31 10:46:00+01:00",
+        "2026-12-31 10:47:00+01:00",
+        "2026-12-31 10:48:00+01:00",
+        "2026-12-31 10:49:00+01:00",
+        "2026-12-31 10:50:00+01:00",
+        "2026-12-31 10:51:00+01:00",
+        "2026-12-31 10:52:00+01:00",
+        "2026-12-31 10:53:00+01:00",
+        "2026-12-31 10:54:00+01:00",
+        "2026-12-31 10:55:00+01:00",
+        "2026-12-31 10:56:00+01:00",
+        "2026-12-31 10:57:00+01:00",
+        "2026-12-31 10:58:00+01:00",
+        "2026-12-31 10:59:00+01:00",
+        "2026-12-31 11:00:00+01:00",
+        "2026-12-31 11:01:00+01:00",
+        "2026-12-31 11:02:00+01:00"
+      ],
+      "Values": [
+        4.0,
+        7.0,
+        4.0,
+        6.0,
+        7.0,
+        4.0,
+        5.0,
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0,
+        4.0,
+        6.0,
+        8.0,
+        4.0
+      ],
+      "StatusCode": "Complete"
+    },
+    {
+      "Id": "errores",
+      "Label": "Errores5xx",
+      "Timestamps": [
+        "2026-12-31 10:50:00+01:00",
+        "2026-12-31 10:51:00+01:00",
+        "2026-12-31 10:58:00+01:00"
+      ],
+      "Values": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "StatusCode": "Complete"
+    },
+    {
+      "Id": "latencia",
+      "Label": "DuracionMs",
+      "Timestamps": [
+        "2026-12-31 10:43:00+01:00",
+        "2026-12-31 10:44:00+01:00",
+        "2026-12-31 10:45:00+01:00",
+        "2026-12-31 10:46:00+01:00",
+        "2026-12-31 10:47:00+01:00",
+        "2026-12-31 10:48:00+01:00",
+        "2026-12-31 10:49:00+01:00",
+        "2026-12-31 10:50:00+01:00",
+        "2026-12-31 10:51:00+01:00",
+        "2026-12-31 10:52:00+01:00",
+        "2026-12-31 10:53:00+01:00",
+        "2026-12-31 10:54:00+01:00",
+        "2026-12-31 10:55:00+01:00",
+        "2026-12-31 10:56:00+01:00",
+        "2026-12-31 10:57:00+01:00",
+        "2026-12-31 10:58:00+01:00",
+        "2026-12-31 10:59:00+01:00",
+        "2026-12-31 11:00:00+01:00",
+        "2026-12-31 11:01:00+01:00",
+        "2026-12-31 11:02:00+01:00"
+      ],
+      "Values": [
+        1.249043771757226,
+        1.2397044074276655,
+        0.46929939041368207,
+        1.061498820254229,
+        1.1051934033855895,
+        0.3663904782398383,
+        80.41601683985591,
+        0.920996814886769,
+        0.6041605012205475,
+        0.32052475843042966,
+        0.311336775929358,
+        0.3580783744148356,
+        0.3237160588956069,
+        0.3146462513011375,
+        0.31474809540121823,
+        0.5361199590509559,
+        0.3243573941519943,
+        0.8001231860770003,
+        0.9221737050082476,
+        0.32052475843042966
+      ],
+      "StatusCode": "Complete"
+    }
+  ],
+  "alarmas": [
+    {
+      "AlarmName": "s18-errores-5xx",
+      "AlarmArn": "arn:aws:cloudwatch:eu-north-1:398915901237:alarm:s18-errores-5xx",
+      "AlarmConfigurationUpdatedTimestamp": "2026-12-31 10:35:43.901000+01:00",
+      "ActionsEnabled": false,
+      "OKActions": [],
+      "AlarmActions": [],
+      "InsufficientDataActions": [],
+      "StateValue": "ALARM",
+      "StateReason": "Threshold Crossed: 1 datapoint [1.0 (31/12/26 09:58:00)] was greater than or equal to the threshold (1.0).",
+      "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-31T09:59:55.269+0000\",\"startDate\":\"2026-12-31T09:58:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[1.0],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-31T09:58:00.000+0000\",\"sampleCount\":1.0,\"value\":1.0}]}",
+      "StateUpdatedTimestamp": "2026-12-31 10:59:55.271000+01:00",
+      "MetricName": "Errores5xx",
+      "Namespace": "S18/API",
+      "Statistic": "Sum",
+      "Dimensions": [],
+      "Period": 60,
+      "EvaluationPeriods": 1,
+      "Threshold": 1.0,
+      "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+      "TreatMissingData": "notBreaching",
+      "StateTransitionedTimestamp": "2026-12-31 10:59:55.271000+01:00"
+    }
+  ],
+  "historial_alarma": [
+    {
+      "AlarmName": "s18-errores-5xx",
+      "AlarmType": "MetricAlarm",
+      "Timestamp": "2026-12-31 10:59:55.271000+01:00",
+      "HistoryItemType": "StateUpdate",
+      "HistorySummary": "Alarm updated from OK to ALARM",
+      "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-31T09:58:55.269+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-31T09:57:00.000+0000\"}]}},\"newState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"Threshold Crossed: 1 datapoint [1.0 (31/12/26 09:58:00)] was greater than or equal to the threshold (1.0).\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-31T09:59:55.269+0000\",\"startDate\":\"2026-12-31T09:58:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[1.0],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-31T09:58:00.000+0000\",\"sampleCount\":1.0,\"value\":1.0}]}}}"
+    },
+    {
+      "AlarmName": "s18-errores-5xx",
+      "AlarmType": "MetricAlarm",
+      "Timestamp": "2026-12-31 10:58:55.272000+01:00",
+      "HistoryItemType": "StateUpdate",
+      "HistorySummary": "Alarm updated from ALARM to OK",
+      "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"Threshold Crossed: 1 datapoint [1.0 (31/12/26 09:50:00)] was greater than or equal to the threshold (1.0).\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-31T09:51:55.269+0000\",\"startDate\":\"2026-12-31T09:50:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[1.0],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-31T09:50:00.000+0000\",\"sampleCount\":1.0,\"value\":1.0}]}},\"newState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-31T09:58:55.269+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-31T09:57:00.000+0000\"}]}}}"
+    },
+    {
+      "AlarmName": "s18-errores-5xx",
+      "AlarmType": "MetricAlarm",
+      "Timestamp": "2026-12-31 10:51:55.272000+01:00",
+      "HistoryItemType": "StateUpdate",
+      "HistorySummary": "Alarm updated from OK to ALARM",
+      "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-31T09:36:55.269+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-31T09:35:00.000+0000\"}]}},\"newState\":{\"stateValue\":\"ALARM\",\"stateReason\":\"Threshold Crossed: 1 datapoint [1.0 (31/12/26 09:50:00)] was greater than or equal to the threshold (1.0).\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-31T09:51:55.269+0000\",\"startDate\":\"2026-12-31T09:50:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[1.0],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-31T09:50:00.000+0000\",\"sampleCount\":1.0,\"value\":1.0}]}}}"
+    },
+    {
+      "AlarmName": "s18-errores-5xx",
+      "AlarmType": "MetricAlarm",
+      "Timestamp": "2026-12-31 10:36:55.271000+01:00",
+      "HistoryItemType": "StateUpdate",
+      "HistorySummary": "Alarm updated from INSUFFICIENT_DATA to OK",
+      "HistoryData": "{\"version\":\"1.0\",\"oldState\":{\"stateValue\":\"INSUFFICIENT_DATA\",\"stateReason\":\"Unchecked: Initial alarm creation\"},\"newState\":{\"stateValue\":\"OK\",\"stateReason\":\"Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].\",\"stateReasonData\":{\"version\":\"1.0\",\"queryDate\":\"2026-12-31T09:36:55.269+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-31T09:35:00.000+0000\"}]}}}"
+    }
+  ]
+}

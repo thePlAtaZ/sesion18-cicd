@@ -1,0 +1,317 @@
+Tests	Ejecutar tests sin proveedor de pago	﻿2026-12-31T09:36:20.5295315Z ##[group]Run python -m pytest -v --junitxml=evidencias-ci/tests.xml
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5295969Z ^[[36;1mpython -m pytest -v --junitxml=evidencias-ci/tests.xml^[[0m
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5324651Z shell: /usr/bin/bash -e {0}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5324971Z env:
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5325226Z   APP_ENV: local
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5325465Z   API_MODE: demo
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5325735Z   APP_VERSION: 5ec826a55b7373eb825db7931e2fc65fc6bde143
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5326124Z   PIP_DISABLE_PIP_VERSION_CHECK: 1
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5326614Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5326988Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5327379Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5327718Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5328033Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5328404Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:20.5328777Z ##[endgroup]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.3412955Z ============================= test session starts ==============================
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.3414048Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.3415105Z cachedir: .pytest_cache
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.3415552Z rootdir: /home/runner/work/sesion18-cicd/sesion18-cicd
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.3415983Z configfile: pyproject.toml
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.3416442Z testpaths: tests
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.3416792Z plugins: anyio-4.17.0
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.4582462Z collecting ... collected 47 items
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.4582917Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.4707444Z tests/test_api.py::test_health_informa_version_y_no_consulta_al_proveedor PASSED [  2%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.4771973Z tests/test_api.py::test_incidencia_valida_devuelve_la_clasificacion_del_proveedor PASSED [  4%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.4830566Z tests/test_api.py::test_elimina_espacios_exteriores_antes_de_consultar PASSED [  6%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.4894296Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[ausente] PASSED [  8%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.4953274Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[vacio] PASSED [ 10%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5010006Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[espacios] PASSED [ 12%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5067530Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[numero] PASSED [ 14%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5126881Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[booleano] PASSED [ 17%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5183869Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[null] PASSED [ 19%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5240865Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[lista] PASSED [ 21%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5298582Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[largo] PASSED [ 23%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5355360Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[extra] PASSED [ 25%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5420489Z tests/test_api.py::test_entrada_invalida_se_rechaza_sin_consultar_al_proveedor[array] PASSED [ 27%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5476226Z tests/test_api.py::test_json_mal_formado_se_rechaza_sin_consultar PASSED [ 29%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5534345Z tests/test_api.py::test_limite_de_mil_caracteres_se_acepta PASSED        [ 31%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5810132Z tests/test_api.py::test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo] FAILED [ 34%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5869450Z tests/test_api.py::test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[timeout] PASSED [ 36%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5927996Z tests/test_api.py::test_salida_invalida_del_proveedor_no_llega_como_exito[categoria] PASSED [ 38%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.5986900Z tests/test_api.py::test_salida_invalida_del_proveedor_no_llega_como_exito[prioridad] PASSED [ 40%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6043883Z tests/test_api.py::test_salida_invalida_del_proveedor_no_llega_como_exito[respuesta_vacia] PASSED [ 42%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6101631Z tests/test_api.py::test_salida_invalida_del_proveedor_no_llega_como_exito[campo_ausente] PASSED [ 44%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6167298Z tests/test_api.py::test_salida_invalida_del_proveedor_no_llega_como_exito[extra] PASSED [ 46%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6439019Z tests/test_api.py::test_salida_invalida_del_proveedor_no_llega_como_exito[respuesta_larga] PASSED [ 48%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6495931Z tests/test_api.py::test_error_inesperado_devuelve_500_controlado PASSED  [ 51%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6557387Z tests/test_api.py::test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[exito] PASSED [ 53%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6650391Z tests/test_api.py::test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo] FAILED [ 55%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6709204Z tests/test_api.py::test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[timeout] PASSED [ 57%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6767070Z tests/test_api.py::test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[inesperado] PASSED [ 59%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6825629Z tests/test_api.py::test_validacion_no_reproduce_el_texto_recibido_en_el_error PASSED [ 61%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6883348Z tests/test_bedrock.py::test_adaptador_real_valida_y_devuelve_la_herramienta_del_sdk PASSED [ 63%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.6959812Z tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta0] FAILED [ 65%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7033410Z tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta1] FAILED [ 68%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7105825Z tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta2] FAILED [ 70%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7162059Z tests/test_bedrock.py::test_errores_del_sdk_se_traducen_sin_exponer_detalles[fallo0-504] PASSED [ 72%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7236801Z tests/test_bedrock.py::test_errores_del_sdk_se_traducen_sin_exponer_detalles[fallo1-502] FAILED [ 74%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7241560Z tests/test_config_y_demo.py::test_configuracion_por_defecto_no_necesita_claves PASSED [ 76%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7308955Z tests/test_config_y_demo.py::test_staging_lee_configuracion_externa_y_anuncia_la_version PASSED [ 78%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7315509Z tests/test_config_y_demo.py::test_configuracion_invalida_impide_arrancar[APP_ENV-inventado] PASSED [ 80%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7321819Z tests/test_config_y_demo.py::test_configuracion_invalida_impide_arrancar[APP_VERSION- ] PASSED [ 82%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7327517Z tests/test_config_y_demo.py::test_configuracion_invalida_impide_arrancar[API_MODE-real] PASSED [ 85%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7380306Z tests/test_config_y_demo.py::test_demo_funciona_sin_red_ni_modelo_real[acceso] PASSED [ 87%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7432097Z tests/test_config_y_demo.py::test_demo_funciona_sin_red_ni_modelo_real[facturacion] PASSED [ 89%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7492492Z tests/test_config_y_demo.py::test_demo_funciona_sin_red_ni_modelo_real[tecnica] PASSED [ 91%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7546049Z tests/test_config_y_demo.py::test_demo_funciona_sin_red_ni_modelo_real[otra] PASSED [ 93%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7615012Z tests/test_config_y_demo.py::test_fallo_controlado_en_staging_devuelve_502_sin_resultado FAILED [ 95%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7620430Z tests/test_config_y_demo.py::test_inyeccion_de_fallo_se_rechaza_fuera_de_staging PASSED [ 97%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7639319Z tests/test_config_y_demo.py::test_bandera_de_fallo_exige_un_booleano_explicito PASSED [100%]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7639936Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7640124Z =================================== FAILURES ===================================
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7640899Z ____ test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo] _____
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7641248Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7641532Z cliente = <starlette.testclient.TestClient object at 0x7fcadb926c60>
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7642104Z proveedor = <AsyncMock spec='Proveedor' id='140509244539584'>
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7642753Z fallo = ErrorProveedor('detalle privado del proveedor'), estado = 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7643527Z codigo = 'fallo_proveedor'
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7643785Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7643956Z     @pytest.mark.parametrize(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7644510Z         ("fallo", "estado", "codigo"),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7644867Z         [
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7645431Z             (ErrorProveedor("detalle privado del proveedor"), 502, "fallo_proveedor"),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7646482Z             (TiempoProveedorAgotado("detalle privado del proveedor"), 504, "tiempo_agotado"),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7647477Z         ],
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7647925Z         ids=["fallo", "timeout"],
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7648408Z     )
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7649032Z     def test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7649791Z         cliente, proveedor, fallo, estado, codigo
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7650447Z     ):
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7650996Z         proveedor.clasificar.side_effect = fallo
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7651553Z     
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7652327Z         respuesta = cliente.post("/clasificar", json={"texto": "No puedo acceder a mi cuenta."})
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7653149Z     
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7653569Z >       assert respuesta.status_code == estado
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7654374Z E       assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7654908Z E        +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7655309Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7655542Z tests/test_api.py:119: AssertionError
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7656256Z ----------------------------- Captured stderr call -----------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7658528Z {"fecha": "2026-12-31T09:36:22.557429+00:00", "evento": "peticion", "request_id": "a0ce7edb-5350-45ba-8d65-f16fafe5c39a", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.59, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7660846Z HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7661704Z ------------------------------ Captured log call -------------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7664000Z INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:36:22.557429+00:00", "evento": "peticion", "request_id": "a0ce7edb-5350-45ba-8d65-f16fafe5c39a", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.59, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7666662Z INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7667748Z _____ test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo] ______
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7668363Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7668783Z cliente = <starlette.testclient.TestClient object at 0x7fcadb931190>
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7669807Z proveedor = <AsyncMock spec='Proveedor' id='140509244543040'>
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7670696Z caplog = <_pytest.logging.LogCaptureFixture object at 0x7fcadb9140b0>
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7671802Z fallo = ErrorProveedor('CLAVE-PRIVADA-FICTICIA'), estado = 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7672478Z codigo = 'fallo_proveedor'
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7672854Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7673091Z     @pytest.mark.parametrize(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7673606Z         ("fallo", "estado", "codigo"),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7674282Z         [
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7674704Z             (None, 200, None),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7675377Z             (ErrorProveedor("CLAVE-PRIVADA-FICTICIA"), 502, "fallo_proveedor"),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7676417Z             (TiempoProveedorAgotado("CLAVE-PRIVADA-FICTICIA"), 504, "tiempo_agotado"),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7677409Z             (RuntimeError("CLAVE-PRIVADA-FICTICIA"), 500, "error_interno"),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7678119Z         ],
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7678590Z         ids=["exito", "fallo", "timeout", "inesperado"],
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7679174Z     )
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7679764Z     def test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7680629Z         cliente, proveedor, caplog, fallo, estado, codigo
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7681372Z     ):
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7681863Z         proveedor.clasificar.side_effect = fallo
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7682452Z     
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7682910Z         respuesta = cliente.post(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7683418Z             "/clasificar",
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7683943Z             json={"texto": "TEXTO-PRIVADO-FICTICIO"},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7685657Z             headers={"Authorization": "***"},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7686383Z         )
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7686780Z     
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7687433Z         registros = [record for record in caplog.records if record.name == "sesion18.api"]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7688273Z         assert len(registros) == 1
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7688885Z         evento = json.loads(registros[0].getMessage())
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7689662Z         assert evento["request_id"] == respuesta.headers["x-request-id"]
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7690438Z         assert evento["version"] == "version-pruebas"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7691066Z >       assert evento["estado"] == estado
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7691601Z E       assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7691912Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7692119Z tests/test_api.py:188: AssertionError
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7692828Z ----------------------------- Captured stderr call -----------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7695150Z {"fecha": "2026-12-31T09:36:22.659828+00:00", "evento": "peticion", "request_id": "2d52f018-3776-4655-a7ca-0b485622d029", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.592, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7697306Z HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7698209Z ------------------------------ Captured log call -------------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7700574Z INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:36:22.659828+00:00", "evento": "peticion", "request_id": "2d52f018-3776-4655-a7ca-0b485622d029", "version": "version-pruebas", "entorno": "local", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.592, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7703057Z INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7704361Z __________ test_respuesta_incompleta_del_sdk_produce_502[respuesta0] ___________
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7704950Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7705149Z respuesta = {}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7705382Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7705606Z     @pytest.mark.parametrize(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7706469Z         "respuesta",
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7706911Z         [
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7707198Z             {},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7707500Z             {"stopReason": "max_tokens"},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7707920Z             {"stopReason": "tool_use", "output": {"message": {"content": []}}},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7708774Z         ],
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7709017Z     )
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7709318Z     def test_respuesta_incompleta_del_sdk_produce_502(respuesta):
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7709839Z         cliente, _ = cliente_con_respuesta(respuesta)
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7710182Z         with cliente:
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7710568Z             salida = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7711042Z >       assert salida.status_code == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7711358Z E       assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7711718Z E        +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7711936Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7712099Z tests/test_bedrock.py:54: AssertionError
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7712533Z ----------------------------- Captured stderr call -----------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7713633Z {"fecha": "2026-12-31T09:36:22.692520+00:00", "evento": "peticion", "request_id": "e0f0d6da-4e4a-4cfc-aaca-863f6db1104e", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.841, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7715323Z HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7715840Z ------------------------------ Captured log call -------------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7717073Z INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:36:22.692520+00:00", "evento": "peticion", "request_id": "e0f0d6da-4e4a-4cfc-aaca-863f6db1104e", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.841, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7718498Z INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7719088Z __________ test_respuesta_incompleta_del_sdk_produce_502[respuesta1] ___________
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7719412Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7719538Z respuesta = {'stopReason': 'max_tokens'}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7719775Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7719904Z     @pytest.mark.parametrize(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7720213Z         "respuesta",
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7720579Z         [
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7720827Z             {},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7721092Z             {"stopReason": "max_tokens"},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7721513Z             {"stopReason": "tool_use", "output": {"message": {"content": []}}},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7721917Z         ],
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7722136Z     )
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7722486Z     def test_respuesta_incompleta_del_sdk_produce_502(respuesta):
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7722908Z         cliente, _ = cliente_con_respuesta(respuesta)
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7723255Z         with cliente:
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7723676Z             salida = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7724253Z >       assert salida.status_code == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7724623Z E       assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7724942Z E        +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7725159Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7725301Z tests/test_bedrock.py:54: AssertionError
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7725750Z ----------------------------- Captured stderr call -----------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7726804Z {"fecha": "2026-12-31T09:36:22.699693+00:00", "evento": "peticion", "request_id": "44fe3403-4aeb-4d82-82ba-a6cebf2f7403", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.878, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7727954Z HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7728419Z ------------------------------ Captured log call -------------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7729617Z INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:36:22.699693+00:00", "evento": "peticion", "request_id": "44fe3403-4aeb-4d82-82ba-a6cebf2f7403", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.878, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7730831Z INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7731407Z __________ test_respuesta_incompleta_del_sdk_produce_502[respuesta2] ___________
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.7731734Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8045662Z respuesta = {'stopReason': 'tool_use', 'output': {'message': {'content': []}}}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8046361Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8046765Z     @pytest.mark.parametrize(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8047317Z         "respuesta",
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8047781Z         [
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8048320Z             {},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8048749Z             {"stopReason": "max_tokens"},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8049467Z             {"stopReason": "tool_use", "output": {"message": {"content": []}}},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8050155Z         ],
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8050565Z     )
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8051137Z     def test_respuesta_incompleta_del_sdk_produce_502(respuesta):
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8051874Z         cliente, _ = cliente_con_respuesta(respuesta)
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8052682Z         with cliente:
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8053370Z             salida = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8054412Z >       assert salida.status_code == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8055020Z E       assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8055528Z E        +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8055909Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8056128Z tests/test_bedrock.py:54: AssertionError
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8057053Z ----------------------------- Captured stderr call -----------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8059312Z {"fecha": "2026-12-31T09:36:22.707044+00:00", "evento": "peticion", "request_id": "534f4c26-1377-4d30-96f3-6e235bbbb2f7", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.886, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8061661Z HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8062518Z ------------------------------ Captured log call -------------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8064960Z INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:36:22.707044+00:00", "evento": "peticion", "request_id": "534f4c26-1377-4d30-96f3-6e235bbbb2f7", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.886, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8066607Z INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8067279Z ______ test_errores_del_sdk_se_traducen_sin_exponer_detalles[fallo1-502] _______
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8067641Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8068133Z fallo = ClientError('An error occurred (ServiceUnavailableException) when calling the Converse operation: detalle privado')
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8068836Z estado = 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8068981Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8069144Z     @pytest.mark.parametrize(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8069576Z         ("fallo", "estado"),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8069891Z         [
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8070327Z             (ReadTimeoutError(endpoint_url="https://bedrock.invalid"), 504),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8070794Z             (
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8071080Z                 ClientError(
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8071639Z                     {"Error": {"Code": "ServiceUnavailableException", "Message": "detalle privado"}},
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8072491Z                     "Converse",
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8072833Z                 ),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8073124Z                 502,
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8073402Z             ),
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8073728Z         ],
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8073985Z     )
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8074578Z     def test_errores_del_sdk_se_traducen_sin_exponer_detalles(fallo, estado):
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8075297Z         cliente, _ = cliente_con_respuesta(fallo=fallo)
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8075679Z         with cliente:
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8076148Z             salida = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8076664Z >       assert salida.status_code == estado
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8077008Z E       assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8077406Z E        +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8077683Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8077875Z tests/test_bedrock.py:75: AssertionError
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8078367Z ----------------------------- Captured stderr call -----------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8079633Z {"fecha": "2026-12-31T09:36:22.719988+00:00", "evento": "peticion", "request_id": "5cb4f652-b2c8-48da-aec2-e49b9b53c3e5", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.88, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8080933Z HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8081565Z ------------------------------ Captured log call -------------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8083141Z INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:36:22.719988+00:00", "evento": "peticion", "request_id": "5cb4f652-b2c8-48da-aec2-e49b9b53c3e5", "version": "desarrollo-local", "entorno": "local", "modo": "real", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.88, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8085001Z INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8085870Z _________ test_fallo_controlado_en_staging_devuelve_502_sin_resultado __________
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8086262Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8086461Z     def test_fallo_controlado_en_staging_devuelve_502_sin_resultado():
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8087121Z         cfg = Configuracion(entorno="staging", simular_fallo_proveedor=True)
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8087654Z         with TestClient(crear_app(cfg)) as cliente:
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8088317Z             respuesta = cliente.post("/clasificar", json={"texto": "Mi cuenta falla."})
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8088863Z >       assert respuesta.status_code == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8089216Z E       assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8089647Z E        +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8089949Z 
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8090104Z tests/test_config_y_demo.py:82: AssertionError
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8090703Z ----------------------------- Captured stderr call -----------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8092023Z {"fecha": "2026-12-31T09:36:22.757912+00:00", "evento": "peticion", "request_id": "2717fe23-3425-4897-816d-019b185a4486", "version": "desarrollo-local", "entorno": "staging", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.643, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8093332Z HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8094018Z ------------------------------ Captured log call -------------------------------
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8095620Z INFO     sesion18.api:app.py:76 {"fecha": "2026-12-31T09:36:22.757912+00:00", "evento": "peticion", "request_id": "2717fe23-3425-4897-816d-019b185a4486", "version": "desarrollo-local", "entorno": "staging", "modo": "demo", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.643, "codigo_error": null, "error_tipo": null}
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8097199Z INFO     httpx2:_client.py:1094 HTTP Request: POST http://testserver/clasificar "HTTP/1.1 200 OK"
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8098105Z - generated xml file: /home/runner/work/sesion18-cicd/sesion18-cicd/evidencias-ci/tests.xml -
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8098774Z =========================== short test summary info ============================
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8099674Z FAILED tests/test_api.py::test_fallo_del_proveedor_devuelve_error_sin_inventar_resultado[fallo] - assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8100374Z  +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8101104Z FAILED tests/test_api.py::test_log_correlaciona_peticion_sin_incluir_texto_ni_secretos[fallo] - assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8101958Z FAILED tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta0] - assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8102577Z  +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8103309Z FAILED tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta1] - assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8103964Z  +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8104892Z FAILED tests/test_bedrock.py::test_respuesta_incompleta_del_sdk_produce_502[respuesta2] - assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8105538Z  +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8106184Z FAILED tests/test_bedrock.py::test_errores_del_sdk_se_traducen_sin_exponer_detalles[fallo1-502] - assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8106967Z  +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8107583Z FAILED tests/test_config_y_demo.py::test_fallo_controlado_en_staging_devuelve_502_sin_resultado - assert 200 == 502
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8108394Z  +  where 200 = <Response [200 OK]>.status_code
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8108957Z ========================= 7 failed, 40 passed in 0.42s =========================
+Tests	Ejecutar tests sin proveedor de pago	2026-12-31T09:36:22.8917994Z ##[error]Process completed with exit code 1.
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	﻿2026-12-31T09:36:41.6098489Z ##[group]Run printf 'Calidad: %s\nTests: %s\nImagen: %s\n' "$CALIDAD" "$TESTS" "$IMAGEN"
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:41.6099816Z ^[[36;1mprintf 'Calidad: %s\nTests: %s\nImagen: %s\n' "$CALIDAD" "$TESTS" "$IMAGEN"^[[0m
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:41.6100485Z ^[[36;1mtest "$CALIDAD" = success^[[0m
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:41.6101049Z ^[[36;1mtest "$TESTS" = success^[[0m
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:41.6101571Z ^[[36;1mtest "$IMAGEN" = success^[[0m
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7769185Z shell: /usr/bin/bash -e {0}
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7770300Z env:
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7770995Z   APP_ENV: local
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7771728Z   API_MODE: demo
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7772506Z   APP_VERSION: 5ec826a55b7373eb825db7931e2fc65fc6bde143
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7773540Z   PIP_DISABLE_PIP_VERSION_CHECK: 1
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7774342Z   CALIDAD: success
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7775006Z   TESTS: failure
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7775737Z   IMAGEN: success
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7776387Z ##[endgroup]
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7994410Z Calidad: success
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7996217Z Tests: failure
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.7997751Z Imagen: success
+CI obligatoria	Exigir que todas las comprobaciones hayan pasado	2026-12-31T09:36:42.8015766Z ##[error]Process completed with exit code 1.

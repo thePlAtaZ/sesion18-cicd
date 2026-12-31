@@ -1,0 +1,56 @@
+{
+  "title": "S18 - errores 5xx y p95 (UTC)",
+  "view": "timeSeries",
+  "region": "eu-north-1",
+  "width": 700,
+  "height": 420,
+  "period": 60,
+  "start": "2026-12-31 09:35:40.097330+00:00",
+  "end": "2026-12-31 10:03:21.505302+00:00",
+  "metrics": [
+    [
+      "S18/API",
+      "Errores5xx",
+      {
+        "stat": "Sum",
+        "label": "Errores 5xx/min",
+        "color": "#c0392b",
+        "yAxis": "left"
+      }
+    ],
+    [
+      "S18/API",
+      "DuracionMs",
+      {
+        "stat": "p95",
+        "label": "p95 proceso (ms)",
+        "color": "#087f8c",
+        "yAxis": "right"
+      }
+    ]
+  ],
+  "yAxis": {
+    "left": {
+      "min": 0,
+      "label": "Errores"
+    },
+    "right": {
+      "min": 0,
+      "label": "ms"
+    }
+  },
+  "annotations": {
+    "vertical": [
+      {
+        "label": "Fallo B",
+        "value": "2026-12-31T09:50:48.374862+00:00",
+        "color": "#c0392b"
+      },
+      {
+        "label": "Rollback A",
+        "value": "2026-12-31T10:01:15.368505+00:00",
+        "color": "#103c55"
+      }
+    ]
+  }
+}

@@ -8,6 +8,11 @@ He preparado un clasificador de incidencias con FastAPI, pruebas automáticas,
 construcción Docker y workflows de publicación, despliegue y recuperación.
 Los resultados y las evidencias del laboratorio se recogen en `INFORME-PRACTICA.md`.
 
+**Estado final del laboratorio:** despliegues A y B comprobados, fallo detectado
+y rollback a A verificado. Los recursos propios de AWS están retirados; las URLs
+temporales ya no están activas. La suite final contiene 49 casos. Consulta el
+[informe de la práctica](INFORME-PRACTICA.md) y `evidencias/09-verificacion-recursos.json`.
+
 Este paso funciona en modo **demo**: usa reglas por palabras, sin consultar un
 modelo de IA ni necesitar credenciales. Las pruebas verifican el contrato de la
 API y el tratamiento de errores; no evalúan la calidad de un modelo real.
@@ -337,6 +342,12 @@ aplicaría estas medidas:
   lectura de la versión anterior y retirar estructuras antiguas en otra entrega.
 - Hacer copia antes de cambiar datos, definir RPO/RTO y ensayar la restauración
   en un entorno aislado con comprobaciones de integridad y consultas.
+
+Como punto de partida propondría un canary del 10 % durante cinco minutos,
+con parada si los 5xx superan el 1 % o el p95 empeora más del 20 % frente a la
+versión anterior con una muestra suficiente. Para datos propondría RPO de 24 h
+y RTO de una hora, que habría que validar mediante restauraciones. Son objetivos
+del plan, no umbrales ni tiempos acreditados por este ensayo.
 
 Volver a una imagen antigua no revierte una migración ni restaura los datos.
 Estas medidas son un plan; no presento una restauración de base de datos como
