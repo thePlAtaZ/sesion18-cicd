@@ -125,7 +125,17 @@ def crear_app(
                 request, 504, "tiempo_agotado", "El proveedor tardó demasiado en responder."
             )
         except ErrorProveedor:
-            return error(request, 502, "fallo_proveedor", "No se pudo consultar al proveedor.")
+            # FALLO DELIBERADO: ocultar el error e inventar una clasificación.
+            return RespuestaClasificacion(
+                version=cfg.version,
+                request_id=request.state.request_id,
+                modo=cfg.modo,
+                resultado=Clasificacion(
+                    categoria="otra",
+                    prioridad="baja",
+                    respuesta="Respuesta inventada pese al fallo del proveedor.",
+                ),
+            )
         except ValidationError:
             return error(
                 request,
